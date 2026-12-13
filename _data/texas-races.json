@@ -1,0 +1,3227 @@
+{
+ "meta": {
+  "lastChecked": "2026-12-12",
+  "lastCheckedLabel": "December 12, 2026",
+  "count": 152
+ },
+ "races": [
+  {
+   "id": "alamo-city-ultra",
+   "name": "Alamo City Ultra",
+   "city": "San Antonio",
+   "region": "Hill Country & San Antonio",
+   "month": "Jan",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "5.1-mile loop with about 581 ft of climb",
+   "official": "https://www.riseracingco.com/alamo-city-ultra",
+   "signup": "https://ultrasignup.com/register.aspx?did=136418",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "bandera-endurance-trail-race",
+   "name": "Bandera Endurance Trail Race",
+   "city": "Bandera",
+   "region": "Hill Country & San Antonio",
+   "month": "Jan",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rugged, rocky Hill Country; 50K loop (100K is two laps)",
+   "official": "https://www.tejastrails.com/bandera",
+   "signup": "https://runsignup.com/Race/TX/Bandera/BanderaEnduranceTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "big-bend-ultra",
+   "name": "Big Bend Ultra",
+   "city": "Terlingua",
+   "region": "West Texas & Panhandle",
+   "month": "Jan",
+   "distances": [
+    "55K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Trails in the Big Bend area near Terlingua",
+   "official": "https://trailroots.com/big-bend-ultra",
+   "signup": "https://runsignup.com/Race/Events/TX/Terlingua/BigBendUltra",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "canyon-of-the-eagles-new-years-trail-challenge",
+   "name": "Canyon of the Eagles New Year's Trail Challenge",
+   "city": "Burnet",
+   "region": "Austin & Central Texas",
+   "month": "Jan",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky canyon trails at Canyon of the Eagles, Lake Buchanan",
+   "official": "https://fitfoundation.org/new-year-trail-challenge",
+   "signup": "https://runsignup.com/Race/TX/Burnet/NorthlakeshoreTrailRace",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "cowboy-yeti",
+   "name": "Cowboy Yeti",
+   "city": "Bastrop",
+   "region": "Austin & Central Texas",
+   "month": "Jan",
+   "distances": [
+    "60K",
+    "100K"
+   ],
+   "buckets": [
+    "Other",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky singletrack in the Lost Pines; hilly",
+   "official": "https://www.texasoutlawrunning.com/yeti",
+   "signup": "https://ultrasignup.com/register.aspx?did=137661",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "franklin-mountains-trailfest",
+   "name": "Franklin Mountains TrailFest",
+   "city": "El Paso",
+   "region": "West Texas & Panhandle",
+   "month": "Jan",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rugged desert mountain singletrack",
+   "official": "https://humanpotentialrunning.com/franklinmountains/",
+   "signup": "https://ultrasignup.com/register.aspx?did=138124",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "hard-times-100",
+   "name": "Hard Times 100",
+   "city": "New Boston",
+   "region": "East Texas & Piney Woods",
+   "month": "Jan",
+   "distances": [
+    "100 mi",
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "100 mile",
+    "50K",
+    "100K"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Flat Northeast Texas Trail on gravel, dirt, pavement and grass",
+   "official": "",
+   "signup": "https://ultrasignup.com/register.aspx?did=129539",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "lost-pines-endurance-fest",
+   "name": "Lost Pines Endurance Fest",
+   "city": "Bastrop",
+   "region": "Austin & Central Texas",
+   "month": "Jan",
+   "distances": [
+    "50K",
+    "100K",
+    "50 mi",
+    "100 mi",
+    "250K"
+   ],
+   "buckets": [
+    "50K",
+    "100K",
+    "50 mile",
+    "100 mile",
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Packed-dirt singletrack through pines along Lake Bastrop, with gentle rolling terrain",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Bastrop/LostPinesEnduranceChallenge",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "river-ranch-resolution-run",
+   "name": "River Ranch Resolution Run",
+   "city": "Liberty Hill",
+   "region": "Austin & Central Texas",
+   "month": "Jan",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Trail loops near Liberty Hill",
+   "official": "",
+   "signup": "https://runsignup.com/Race/Events/TX/LibertyHill/RiverRanchResolutionRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "running-the-rose",
+   "name": "Running the Rose",
+   "city": "Tyler",
+   "region": "East Texas & Piney Woods",
+   "month": "Jan",
+   "distances": [
+    "54K",
+    "108K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling hills",
+   "official": "https://blazetrails.com/blaze-trails-running/running-the-rose/",
+   "signup": "https://ultrasignup.com/register.aspx?did=139390",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "the-resolution-run",
+   "name": "The Resolution Run",
+   "city": "Waco",
+   "region": "Austin & Central Texas",
+   "month": "Jan",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky dirt singletrack at Cameron Park",
+   "official": "https://www.texasoutlawrunning.com/resolutionrun",
+   "signup": "https://ultrasignup.com/register.aspx?did=128681",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Jan 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "cowtown-ultra",
+   "name": "Cowtown Ultra",
+   "city": "Fort Worth",
+   "region": "DFW & North Texas",
+   "month": "Feb",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Road",
+   "terrainNote": "Road ultra with the Cowtown Marathon weekend",
+   "official": "https://cowtownmarathon.org/races/ultra-marathon/",
+   "signup": "https://raceroster.com/events/2027/115574/the-2027-cowtown-race-weekend",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "cupids-gauntlet",
+   "name": "Cupid's Gauntlet",
+   "city": "Harker Heights",
+   "region": "Austin & Central Texas",
+   "month": "Feb",
+   "distances": [
+    "60K"
+   ],
+   "buckets": [
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky, hilly trails along Stillhouse Hollow Lake",
+   "official": "https://blazetrails.com/blaze-trails-running/cupids-gauntlet/",
+   "signup": "https://ultrasignup.com/register.aspx?did=130025",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Feb 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "dalmatian-run-fest-dizzy-dalmatian-101",
+   "name": "Dalmatian Run Fest (Dizzy Dalmatian 101)",
+   "city": "Fort Worth",
+   "region": "DFW & North Texas",
+   "month": "Feb",
+   "distances": [
+    "33.7 mi",
+    "101 mi"
+   ],
+   "buckets": [
+    "50K",
+    "100 mile"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "Loop course in Fort Worth",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/FortWorth/DalmatianRunFest",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "goliaths-50",
+   "name": "Goliath's 50",
+   "city": "Marble Falls",
+   "region": "Austin & Central Texas",
+   "month": "Feb",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling hills, about 590 ft per 10-mile loop",
+   "official": "https://www.texasoutlawrunning.com/goliaths-50",
+   "signup": "https://ultrasignup.com/register.aspx?did=139151",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "gulf-coast-backyard-ultra",
+   "name": "Gulf Coast Backyard Ultra",
+   "city": "Matagorda",
+   "region": "Houston & Gulf Coast",
+   "month": "Feb",
+   "distances": [
+    "Backyard",
+    "24-hour",
+    "100K"
+   ],
+   "buckets": [
+    "Backyard",
+    "Timed",
+    "100K"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "Part of the Gulf Coast Trail Running Festival at Matagorda Bay Nature Park",
+   "official": "",
+   "signup": "https://runsignup.com/Race/GulfCoastTrailRunning/Page/Backyard-Ultra-Race-Rules",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "horse-thief-trail-run",
+   "name": "Horse Thief Trail Run",
+   "city": "Austin",
+   "region": "Austin & Central Texas",
+   "month": "Feb",
+   "distances": [
+    "30 mi"
+   ],
+   "buckets": [
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "30-mile option; see organizer site",
+   "official": "https://www.trailzen.run/",
+   "signup": "",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "houston-ultra-trail",
+   "name": "Houston Ultra Trail",
+   "city": "Houston",
+   "region": "Houston & Gulf Coast",
+   "month": "Feb",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Natural-surface singletrack in the Houston area",
+   "official": "https://www.trailracingovertexas.com/",
+   "signup": "https://runsignup.com/Race/TX/Houston/BayouTrailRunningFestival",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "jackalope-jam",
+   "name": "Jackalope Jam",
+   "city": "Cat Spring",
+   "region": "Houston & Gulf Coast",
+   "month": "Feb",
+   "distances": [
+    "100-hour",
+    "12-hour",
+    "24-hour",
+    "48-hour",
+    "6-hour",
+    "72-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "2-mile loop (1 mile out and back) on a dirt, grass and gravel farm road",
+   "official": "https://www.trailracingovertexas.com/jackalope",
+   "signup": "https://runsignup.com/Race/TX/CatSpring/JackalopeJam2",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "lake-ray-roberts-100k",
+   "name": "Lake Ray Roberts 100K",
+   "city": "Pilot Point",
+   "region": "DFW & North Texas",
+   "month": "Feb",
+   "distances": [
+    "100K"
+   ],
+   "buckets": [
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Dirt singletrack, grassy trail and ATV roads; hilly out-and-back",
+   "official": "https://www.texasoutlawrunning.com/roberts100",
+   "signup": "https://ultrasignup.com/register.aspx?did=143872",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "north-texas-ultra",
+   "name": "North Texas Ultra",
+   "city": "Jacksboro",
+   "region": "DFW & North Texas",
+   "month": "Feb",
+   "distances": [
+    "50K",
+    "52 mi",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile",
+    "100K"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Soft fine-gravel rail-trail, relatively flat",
+   "official": "https://www.texasoutlawrunning.com/north",
+   "signup": "https://ultrasignup.com/register.aspx?did=137860",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "outlast-houston",
+   "name": "Outlast Houston",
+   "city": "Navasota",
+   "region": "Houston & Gulf Coast",
+   "month": "Feb",
+   "distances": [
+    "6-hour",
+    "12-hour",
+    "24-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Marked trail course; a 5K lap every hour on the hour for 6, 12 or 24 hours",
+   "official": "https://race.runoutlast.com/houston",
+   "signup": "https://race.runoutlast.com/houston",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "rocky-50",
+   "name": "Rocky 50",
+   "city": "Huntsville",
+   "region": "Houston & Gulf Coast",
+   "month": "Feb",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Piney Woods trails at Huntsville State Park; rolling and root-lined",
+   "official": "https://www.tejastrails.com/rocky50",
+   "signup": "https://runsignup.com/Race/TX/Huntsville/Rocky50",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "rocky-raccoon-100",
+   "name": "Rocky Raccoon 100",
+   "city": "Huntsville",
+   "region": "Houston & Gulf Coast",
+   "month": "Feb",
+   "distances": [
+    "100 mi",
+    "100K"
+   ],
+   "buckets": [
+    "100 mile",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Piney Woods loops at Huntsville State Park; roots, rolling, about 1,250 ft per 20-mile loop",
+   "official": "https://www.tejastrails.com/rocky100",
+   "signup": "https://runsignup.com/Race/Events/TX/Huntsville/RockyRaccoonEnduranceTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "sams-last-stand",
+   "name": "Sam's Last Stand",
+   "city": "Richards (Cleveland area)",
+   "region": "Houston & Gulf Coast",
+   "month": "Feb",
+   "distances": [
+    "96 mi"
+   ],
+   "buckets": [
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Fatass-style run on the 96-mile Lone Star Hiking Trail",
+   "official": "",
+   "signup": "https://ultrasignup.com/register.aspx?did=142083",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "space-city-ultra",
+   "name": "Space City Ultra",
+   "city": "Sugar Land",
+   "region": "Houston & Gulf Coast",
+   "month": "Feb",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Flat and fast singletrack loop (about 157 ft per 50K loop)",
+   "official": "https://www.riseracingco.com/space-city-ultra",
+   "signup": "https://ultrasignup.com/register.aspx?did=138821",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "the-thunder-run-san-antonio",
+   "name": "The Thunder Run – San Antonio",
+   "city": "San Antonio",
+   "region": "Hill Country & San Antonio",
+   "month": "Feb",
+   "distances": [
+    "12-hour",
+    "24-hour",
+    "6-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "Timed loop event (6, 12 and 24 hours); first Texas edition",
+   "official": "",
+   "signup": "https://ultrasignup.com/register.aspx?did=145318",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "up-around-the-bend-trail-run",
+   "name": "Up Around the Bend Trail Run",
+   "city": "Bend",
+   "region": "Austin & Central Texas",
+   "month": "Feb",
+   "distances": [
+    "52.4 mi"
+   ],
+   "buckets": [
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Creek crossings, riverside trail and technical singletrack at Colorado Bend",
+   "official": "https://www.perspectivepacing.com/up-around-the-bend",
+   "signup": "https://runsignup.com/Race/Events/TX/Bend/UpAroundTheBendTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "12-hours-border-run",
+   "name": "12 Hours Border Run",
+   "city": "Laredo",
+   "region": "South Texas & Coast",
+   "month": "Mar",
+   "distances": [
+    "12-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "12-hour timed event in Laredo",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Laredo/HoursBorderRun",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Mar 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "bluebonnet-trail-run",
+   "name": "Bluebonnet Trail Run",
+   "city": "Marble Falls",
+   "region": "Austin & Central Texas",
+   "month": "Mar",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Wooded singletrack and meadows on varied Hill Country terrain",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/MarbleFalls/BluebonnetTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "chupacabra-50",
+   "name": "Chupacabra 50",
+   "city": "Quanah",
+   "region": "West Texas & Panhandle",
+   "month": "Mar",
+   "distances": [
+    "53K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Copper Breaks State Park trails and Bull Canyon; slightly hilly",
+   "official": "https://www.texasoutlawrunning.com/chupacabra50",
+   "signup": "https://ultrasignup.com/register.aspx?did=141673",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "crazy-desert-trail-race",
+   "name": "Crazy Desert Trail Race",
+   "city": "San Angelo",
+   "region": "West Texas & Panhandle",
+   "month": "Mar",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky desert trails",
+   "official": "https://crazydesert.org/",
+   "signup": "https://runsignup.com/Race/TX/SanAngelo/CrazyDesert",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "grasslands-trail-run",
+   "name": "Grasslands Trail Run",
+   "city": "Alvord (near Decatur)",
+   "region": "DFW & North Texas",
+   "month": "Mar",
+   "distances": [
+    "100 mi",
+    "50 mi"
+   ],
+   "buckets": [
+    "100 mile",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling hills through pine and oak forest and open fields in the LBJ National Grasslands",
+   "official": "https://grasslandstrailrun.com/",
+   "signup": "https://ultrasignup.com/register.aspx?did=137639",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "great-springs-trail-race-austin",
+   "name": "Great Springs Trail Race – Austin",
+   "city": "Del Valle",
+   "region": "Austin & Central Texas",
+   "month": "Mar",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Singletrack and double track with technical sections and creek-bed climbs",
+   "official": "https://www.tejastrails.com/austin",
+   "signup": "https://runsignup.com/Race/Events/TX/DelValle/GreatSpringsTrailRaceAustin",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "hachie-50",
+   "name": "Hachie 50",
+   "city": "Waxahachie",
+   "region": "DFW & North Texas",
+   "month": "Mar",
+   "distances": [
+    "50 mi"
+   ],
+   "buckets": [
+    "50 mile"
+   ],
+   "terrain": "Road",
+   "terrainNote": "About 90% concrete sidewalk and 10% dirt or gravel; flat out-and-back",
+   "official": "https://www.hachie50.com/Race/TX/Waxahachie/Hachie50",
+   "signup": "https://runsignup.com/Race/Events/TX/Waxahachie/Hachie50",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "hippo-trail-fest",
+   "name": "Hippo Trail Fest",
+   "city": "Hutto",
+   "region": "Austin & Central Texas",
+   "month": "Mar",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling, well-marked 5-mile loop; nothing too technical",
+   "official": "https://www.tejastrails.com/hippo",
+   "signup": "https://runsignup.com/Race?raceId=168737",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "old-baldy-ultra",
+   "name": "Old Baldy Ultra",
+   "city": "Concan",
+   "region": "Hill Country & San Antonio",
+   "month": "Mar",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky dirt singletrack; hilly, about 1,400 ft per 6-mile loop",
+   "official": "https://www.texasoutlawrunning.com/oldbaldy",
+   "signup": "https://ultrasignup.com/register.aspx?did=142361",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "prickly-pear",
+   "name": "Prickly Pear",
+   "city": "San Antonio",
+   "region": "Hill Country & San Antonio",
+   "month": "Mar",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Mostly flat, fast singletrack at McAllister Park",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/SanAntonio/PricklyPearTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "ricochets-riot",
+   "name": "Ricochet's Riot",
+   "city": "Killeen",
+   "region": "Austin & Central Texas",
+   "month": "Mar",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling hills, stream crossings and pasture along the Lampasas River",
+   "official": "https://www.perspectivepacing.com/ricochet-s-riot",
+   "signup": "https://runsignup.com/Race/Events/TX/Killeen/RicochetsRiot",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "rodeo-backyard-ultra",
+   "name": "Rodeo Backyard Ultra",
+   "city": "Spicewood",
+   "region": "Austin & Central Texas",
+   "month": "Mar",
+   "distances": [
+    "8-hour",
+    "Backyard"
+   ],
+   "buckets": [
+    "Timed",
+    "Backyard"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Backyard format near Spicewood",
+   "official": "",
+   "signup": "https://runsignup.com/Race/Events/TX/Spicewood/RodeoBackyardUltraAustinTexasSpringEdition",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "saved-by-the-trail",
+   "name": "Saved By The Trail",
+   "city": "Fort Worth",
+   "region": "DFW & North Texas",
+   "month": "Mar",
+   "distances": [
+    "58K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "7.2-mile loop of shaded singletrack along the Trinity River at Gateway Park",
+   "official": "https://www.riseracingco.com/saved-by-the-trail",
+   "signup": "https://runsignup.com/Race/TX/FortWorth/SavedByTheTrail",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "the-great-root-trail",
+   "name": "The Great Root Trail",
+   "city": "Dallas",
+   "region": "DFW & North Texas",
+   "month": "Mar",
+   "distances": [
+    "33 mi"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling, rocky climbs and descents; about 4,500 m of gain",
+   "official": "https://loveneverendstrailrun.com/the-great-root-trail-race",
+   "signup": "https://runsignup.com/Race/Events/TX/Dallas/TheGreatRootTrailRace",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Mar 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "the-green-ultra-at-millican",
+   "name": "The Green Ultra at Millican",
+   "city": "Millican (Brazos Valley)",
+   "region": "Austin & Central Texas",
+   "month": "Mar",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Singletrack through the Millican Reserve",
+   "official": "https://racefirstlight.com/races/the-green-ultra/",
+   "signup": "https://runsignup.com/Race/Register/?raceId=55561",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "twenty-three-ranch-24-hour-race",
+   "name": "Twenty Three Ranch 24 Hour Race",
+   "city": "Dripping Springs",
+   "region": "Austin & Central Texas",
+   "month": "Mar",
+   "distances": [
+    "24-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "24-hour timed race on a ranch near Dripping Springs",
+   "official": "",
+   "signup": "https://ultrasignup.com/register.aspx?did=145858",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "battle-at-the-brewery",
+   "name": "Battle at the Brewery",
+   "city": "Fort Worth",
+   "region": "DFW & North Texas",
+   "month": "Apr",
+   "distances": [
+    "12-hour",
+    "24-hour",
+    "36-hour",
+    "48-hour",
+    "6-hour",
+    "72-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "2-mile gravel loop on the Trinity River trails",
+   "official": "https://www.riseracingco.com/battle-at-the-brewery",
+   "signup": "https://ultrasignup.com/register.aspx?did=147107",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "brazos-bend-50",
+   "name": "Brazos Bend 50",
+   "city": "Needville",
+   "region": "Houston & Gulf Coast",
+   "month": "Apr",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Flat; crushed rock, singletrack and wide trails (about 10 ft of gain)",
+   "official": "https://www.brazosbend50.com/Race/Events/TX/Needville/BrazosBend502",
+   "signup": "https://runsignup.com/Race/TX/Needville/BrazosBend502",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "brazos-legend",
+   "name": "Brazos Legend",
+   "city": "Waco",
+   "region": "Austin & Central Texas",
+   "month": "Apr",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Dirt and rocky singletrack",
+   "official": "https://www.texasoutlawrunning.com/brazos",
+   "signup": "https://ultrasignup.com/register.aspx?did=140785",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "coyote-trail-run",
+   "name": "Coyote Trail Run",
+   "city": "Cleburne",
+   "region": "DFW & North Texas",
+   "month": "Apr",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Hilly 8-mile loops with 800 to 1,000 ft of gain; technical terrain",
+   "official": "https://blazetrails.com/blaze-trails-running/coyote-trail-run/",
+   "signup": "https://ultrasignup.com/register.aspx?did=130032",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Apr 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "desert-wolf",
+   "name": "Desert Wolf",
+   "city": "Johnson City",
+   "region": "Hill Country & San Antonio",
+   "month": "Apr",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Dirt and rocky single and wide track; desert terrain",
+   "official": "https://www.texasoutlawrunning.com/wolf",
+   "signup": "https://ultrasignup.com/register.aspx?did=140448",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "do-stop-trail",
+   "name": "Do Stop Trail",
+   "city": "Millican",
+   "region": "Austin & Central Texas",
+   "month": "Apr",
+   "distances": [
+    "12-hour",
+    "12-hour (night)",
+    "24-hour",
+    "6-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Private rolling trails; mostly easy",
+   "official": "https://racefirstlight.com/races/dostop-2/",
+   "signup": "https://runsignup.com/Race/TX/Millcan/DoStopTrailRace",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "full-circle-trail-run",
+   "name": "Full Circle Trail Run",
+   "city": "Lewisville / Little Elm",
+   "region": "DFW & North Texas",
+   "month": "Apr",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Trail race near Lewisville",
+   "official": "https://www.perspectivepacing.com/full-circle-trail-run",
+   "signup": "",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "gulf-coast-grind",
+   "name": "Gulf Coast Grind",
+   "city": "Freeport",
+   "region": "Houston & Gulf Coast",
+   "month": "Apr",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Beach race at Surfside Beach",
+   "official": "https://www.riseracingco.com/gulf-coast-grind",
+   "signup": "https://ultrasignup.com/register.aspx?did=143299",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "hells-hills-trail-race",
+   "name": "Hells Hills Trail Race",
+   "city": "Smithville",
+   "region": "Austin & Central Texas",
+   "month": "Apr",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling singletrack through pines at Rocky Hill Ranch; no long climbs",
+   "official": "https://www.tejastrails.com/hellshills",
+   "signup": "https://runsignup.com/Race/Events/TX/Smithville/HellsHillsTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "merus-marathon-and-ultra",
+   "name": "Merus Marathon & Ultra",
+   "city": "Claude",
+   "region": "West Texas & Panhandle",
+   "month": "Apr",
+   "distances": [
+    "52.4 mi"
+   ],
+   "buckets": [
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Canyon trails at Merus Adventure Park in Palo Duro Canyon",
+   "official": "https://www.perspectivepacing.com/merus-marathon",
+   "signup": "https://runsignup.com/Race/Events/TX/Claude/MerusMarathonUltra",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "monkey-butt-mayhem",
+   "name": "Monkey Butt Mayhem",
+   "city": "Gordonville",
+   "region": "DFW & North Texas",
+   "month": "Apr",
+   "distances": [
+    "6-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Hilly Cross Timbers trails with a steep 20% grade hill",
+   "official": "https://www.theactivejoe.com/monkey-butt-mayhem",
+   "signup": "https://ultrasignup.com/register.aspx?did=134936",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Apr 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "pandoras-box-of-rox",
+   "name": "Pandora's Box of Rox",
+   "city": "Burnet",
+   "region": "Austin & Central Texas",
+   "month": "Apr",
+   "distances": [
+    "52.4 mi"
+   ],
+   "buckets": [
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Meadows, scenic overlooks and a large granite dome at Reveille Peak Ranch",
+   "official": "https://www.tejastrails.com/pandora",
+   "signup": "https://runsignup.com/Race/Events/TX/Burnet/PandorasBoxofRox",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "panther-city-ultra",
+   "name": "Panther City Ultra",
+   "city": "Fort Worth",
+   "region": "DFW & North Texas",
+   "month": "Apr",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Natural, unpaved trails with rocky sections and steep climbs",
+   "official": "https://www.riseracingco.com/panther-city-ultra",
+   "signup": "https://runsignup.com/Race/TX/FortWorth/PantherCityUltra",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "toughest-n-texas-trail-runs",
+   "name": "Toughest 'N Texas Trail Runs",
+   "city": "Waco",
+   "region": "Austin & Central Texas",
+   "month": "Apr",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Trail running in Waco",
+   "official": "https://tnttrailruns.com/",
+   "signup": "https://runsignup.com/Race/Events/TX/Waco/ToughestNTexasTrailRuns",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Apr 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "west-texas-ultra",
+   "name": "West Texas Ultra",
+   "city": "Fritch",
+   "region": "West Texas & Panhandle",
+   "month": "Apr",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Dirt, grass and rocky singletrack; rugged and hilly",
+   "official": "https://www.texasoutlawrunning.com/westtexas",
+   "signup": "https://ultrasignup.com/register.aspx?did=142391",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "austins-backyard-ultra",
+   "name": "Austin's Backyard Ultra",
+   "city": "Marble Falls",
+   "region": "Austin & Central Texas",
+   "month": "May",
+   "distances": [
+    "Backyard"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "About half trail and half paved for the backyard loop",
+   "official": "https://fitfoundation.org/austins-backyard-marathon",
+   "signup": "https://runsignup.com/Race/TX/MarbleFalls/AustinsBackyardMarathon",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "east-texas-ultra",
+   "name": "East Texas Ultra",
+   "city": "Mineola",
+   "region": "East Texas & Piney Woods",
+   "month": "May",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Gravel, dirt and pavement; slightly hilly loops",
+   "official": "https://www.texasoutlawrunning.com/easttexas",
+   "signup": "https://ultrasignup.com/register.aspx?did=140464",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "high-hope-endurance-run",
+   "name": "High Hope Endurance Run",
+   "city": "Glen Rose",
+   "region": "DFW & North Texas",
+   "month": "May",
+   "distances": [
+    "200K",
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "Other",
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Hilly ranch trails near Glen Rose",
+   "official": "https://www.mammothrace.com/high-hope-endurance",
+   "signup": "https://runsignup.com/Race/TX/GlenRose/HighHopeEnduranceRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "pechanga-trail-run",
+   "name": "Pechanga Trail Run",
+   "city": "Spicewood",
+   "region": "Austin & Central Texas",
+   "month": "May",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Singletrack",
+   "official": "https://www.perspectivepacing.com/pechanga",
+   "signup": "https://runsignup.com/Race/Events/TX/Spicewood/PechangaTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "possums-revenge",
+   "name": "Possum's Revenge",
+   "city": "Graford",
+   "region": "DFW & North Texas",
+   "month": "May",
+   "distances": [
+    "56K",
+    "52 mi",
+    "69 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile",
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocks, roots, sand and climbs; about 1,460 ft per loop",
+   "official": "https://blazetrails.com/blaze-trails-running/possums-revenge/",
+   "signup": "https://runsignup.com/Race/Events/TX/Graford/PossumsRevenge",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "rivers-edge-trail-race",
+   "name": "River's Edge Trail Race",
+   "city": "Georgetown",
+   "region": "Austin & Central Texas",
+   "month": "May",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Singletrack along the San Gabriel River",
+   "official": "https://www.tejastrails.com/edge",
+   "signup": "https://runsignup.com/Race/TX/Georgetown/RiversEdgeTrailRace",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "sasquatch-shuffle-tx",
+   "name": "Sasquatch Shuffle TX",
+   "city": "Grapeland",
+   "region": "East Texas & Piney Woods",
+   "month": "May",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Pine-laced singletrack with downhills and CCC-built rock stairs",
+   "official": "https://www.riseracingco.com/sasquatch-shuffle",
+   "signup": "https://runsignup.com/Race/TX/Grapeland/SasquatchShuffle",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "spider-mountain-trail-run",
+   "name": "Spider Mountain Trail Run",
+   "city": "Burnet",
+   "region": "Austin & Central Texas",
+   "month": "May",
+   "distances": [
+    "12-hour",
+    "6-hour",
+    "9-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Loops at Spider Mountain bike park; climbing and descending",
+   "official": "https://www.perspectivepacing.com/spider-mountain-trail-run",
+   "signup": "https://runsignup.com/Race/Events/TX/Burnet/SpiderMountain",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "wildflower-trail-run",
+   "name": "Wildflower Trail Run",
+   "city": "Bastrop",
+   "region": "Austin & Central Texas",
+   "month": "May",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Singletrack through the pine forest at Bastrop State Park",
+   "official": "https://www.trailracingovertexas.com/wildflower",
+   "signup": "https://runsignup.com/Race/TX/Bastrop/WildflowerTrailRaces",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "captn-karls-muleshoe-bend",
+   "name": "Capt'n Karl's - Muleshoe Bend",
+   "city": "Spicewood",
+   "region": "Austin & Central Texas",
+   "month": "Jun",
+   "distances": [
+    "60K"
+   ],
+   "buckets": [
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Challenging, rocky and technical",
+   "official": "https://www.perspectivepacing.com/capt-n-karl-s-muleshoe-bend",
+   "signup": "https://runsignup.com/Race/TX/Spicewood/CaptnKarlsMuleshoeBend",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "captn-karls-pedernales-falls",
+   "name": "Capt'n Karl's - Pedernales Falls",
+   "city": "Johnson City",
+   "region": "Hill Country & San Antonio",
+   "month": "Jun",
+   "distances": [
+    "60K"
+   ],
+   "buckets": [
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Hilly, steep, rocky and technical",
+   "official": "https://www.perspectivepacing.com/capt-n-karls-pedernales-falls",
+   "signup": "https://runsignup.com/Race/TX/JohnsonCity/CKTSpedernalesfalls",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "exclamation-5-0",
+   "name": "EXCLAMATION 5.0",
+   "city": "Farmersville",
+   "region": "DFW & North Texas",
+   "month": "Jun",
+   "distances": [
+    "Elimination (hourly)"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "5-mile elimination loop on trail and grass",
+   "official": "https://sigmawolf.net/exclamation5-0/",
+   "signup": "https://ultrasignup.com/register.aspx?did=130443",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Jun 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "fire-trail-running-festival",
+   "name": "Fire Trail Running Festival",
+   "city": "Spring Branch",
+   "region": "Hill Country & San Antonio",
+   "month": "Jun",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky and dirt singletrack; relatively flat",
+   "official": "https://www.texasoutlawrunning.com/firetrail",
+   "signup": "https://ultrasignup.com/register.aspx?did=141684",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "great-springs-trail-race-canyon-lake",
+   "name": "Great Springs Trail Race – Canyon Lake",
+   "city": "Canyon Lake",
+   "region": "Hill Country & San Antonio",
+   "month": "Jun",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Madrone Trail and views of Canyon Lake",
+   "official": "https://www.tejastrails.com/canyon",
+   "signup": "https://runsignup.com/Race/Events/TX/CanyonLake/GreatSpringsTrailRaceCanyonLake",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "hell-horse-hundred",
+   "name": "Hell Horse Hundred",
+   "city": "Big Sandy",
+   "region": "East Texas & Piney Woods",
+   "month": "Jun",
+   "distances": [
+    "100 mi",
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "100 mile",
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Sandy trails at Pale Horse Ranch",
+   "official": "https://www.texasoutlawrunning.com/hellhorse",
+   "signup": "https://ultrasignup.com/register.aspx?did=142622",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "night-at-the-arcade-trail-run",
+   "name": "Night at the Arcade Trail Run",
+   "city": "Smithville",
+   "region": "Austin & Central Texas",
+   "month": "Jun",
+   "distances": [
+    "57K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "7.1-mile night loop through the Lost Pines at Buescher State Park",
+   "official": "https://www.riseracingco.com/night-at-the-arcade-trail-run",
+   "signup": "https://ultrasignup.com/register.aspx?did=144441",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "texoma-challenge",
+   "name": "Texoma Challenge",
+   "city": "Denison",
+   "region": "DFW & North Texas",
+   "month": "Jun",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling hills, about 500 ft per loop at Waterloo Trails",
+   "official": "https://www.texasoutlawrunning.com/texoma",
+   "signup": "https://ultrasignup.com/register.aspx?did=142525",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "austin-solstice-circuit",
+   "name": "Austin Solstice Circuit",
+   "city": "Spicewood",
+   "region": "Austin & Central Texas",
+   "month": "Jul",
+   "distances": [
+    "12-hour",
+    "50K",
+    "52.7 mi"
+   ],
+   "buckets": [
+    "Timed",
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Road",
+   "terrainNote": "Traffic-free 1.64-mile paved loop at Pace Bend Park",
+   "official": "https://fitfoundation.org/austin-solstice-circuit",
+   "signup": "https://runsignup.com/Race/TX/Spicewood/SolsticeCircuitChallenge",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "captn-karls-colorado-bend",
+   "name": "Capt'n Karl's Colorado Bend",
+   "city": "Bend",
+   "region": "Austin & Central Texas",
+   "month": "Jul",
+   "distances": [
+    "60K"
+   ],
+   "buckets": [
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Cliffs, canyons and limestone at Colorado Bend State Park",
+   "official": "https://www.perspectivepacing.com/capt-n-karl-s-colorado-bend",
+   "signup": "https://runsignup.com/Race/TX/Bend/CaptnKarlsColoradoBend",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "dead-night-pines-trail-run",
+   "name": "Dead Night Pines Trail Run",
+   "city": "Tyler",
+   "region": "East Texas & Piney Woods",
+   "month": "Jul",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Night race on rolling trails in Tyler State Park",
+   "official": "https://www.texasoutlawrunning.com/deadnight",
+   "signup": "https://ultrasignup.com/register.aspx?did=138482",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Jul 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "eastern-legend",
+   "name": "Eastern Legend",
+   "city": "Gilmer",
+   "region": "East Texas & Piney Woods",
+   "month": "Jul",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Dirt singletrack with creek crossings on a private ranch",
+   "official": "https://www.texasoutlawrunning.com/easternlegend",
+   "signup": "",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "la-nuit-trail-run",
+   "name": "La Nuit Trail Run",
+   "city": "Dallas",
+   "region": "DFW & North Texas",
+   "month": "Jul",
+   "distances": [
+    "6-hour",
+    "9-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Loops with rock and wood-beam steps; mix of climbs and flat sections",
+   "official": "",
+   "signup": "https://ultrasignup.com/register.aspx?did=145487",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "night-claw",
+   "name": "Night Claw",
+   "city": "Glen Rose",
+   "region": "DFW & North Texas",
+   "month": "Jul",
+   "distances": [
+    "6-hour",
+    "8-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Dirt and rocky singletrack plus a river crossing",
+   "official": "https://www.texasoutlawrunning.com/nightclaw",
+   "signup": "https://ultrasignup.com/register.aspx?did=142915",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "noche-trail-runs",
+   "name": "Noche Trail Runs",
+   "city": "Junction",
+   "region": "Hill Country & San Antonio",
+   "month": "Jul",
+   "distances": [
+    "40 mi"
+   ],
+   "buckets": [
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Wide rocky and singletrack trails; hilly",
+   "official": "https://www.texasoutlawrunning.com/nochetrailruns",
+   "signup": "https://ultrasignup.com/register.aspx?did=144871",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "rise-in-the-pines",
+   "name": "Rise in the Pines",
+   "city": "Smithville",
+   "region": "Austin & Central Texas",
+   "month": "Jul",
+   "distances": [
+    "50K",
+    "100K",
+    "100 mi",
+    "200K"
+   ],
+   "buckets": [
+    "50K",
+    "100K",
+    "100 mile",
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "10K loops of pine singletrack with small hills at Rocky Hill Ranch",
+   "official": "https://www.riseracingco.com/rise-in-the-pines",
+   "signup": "https://runsignup.com/Race/TX/Smithville/RiseInThePines",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "texas-endurance-runs-txer",
+   "name": "Texas Endurance Runs (TxER)",
+   "city": "Fort Worth",
+   "region": "DFW & North Texas",
+   "month": "Jul",
+   "distances": [
+    "Friday Night 24-Hour Fun Run",
+    "48-hour",
+    "Saturday Night 24-Hour Fun Run"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "Timed ruck and run event in Fort Worth; hot, hilly and grassy",
+   "official": "",
+   "signup": "https://runsignup.com/Race/Events/TX/FortWorth/TexasEnduranceRuns",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Jul 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "blazin-summer-sufferfest",
+   "name": "Blazin' Summer Sufferfest",
+   "city": "Cedar Hill",
+   "region": "DFW & North Texas",
+   "month": "Aug",
+   "distances": [
+    "54K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Hilly loops in Cedar Hill",
+   "official": "https://blazetrails.com/blaze-trails-running/blazin-summer-sufferfest-cedar-hill/",
+   "signup": "https://ultrasignup.com/register.aspx?did=131792",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Aug 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "captn-karls-reveille-ranch",
+   "name": "Capt'n Karl's Reveille Ranch",
+   "city": "Burnet",
+   "region": "Austin & Central Texas",
+   "month": "Aug",
+   "distances": [
+    "60K"
+   ],
+   "buckets": [
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rock domes, singletrack and the most climbing of the four Capt'n Karl's venues",
+   "official": "https://www.perspectivepacing.com/capt-n-karls-reveille-peak-ranch",
+   "signup": "https://runsignup.com/Race/TX/Burnet/CaptnKarlsReveillePeakRanch",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "fiesta-night-run",
+   "name": "Fiesta Night Run",
+   "city": "San Antonio",
+   "region": "Hill Country & San Antonio",
+   "month": "Aug",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Night run on Land Heritage Institute trails; 10.5-mile loop",
+   "official": "https://www.texasoutlawrunning.com/fiesta",
+   "signup": "https://ultrasignup.com/register.aspx?did=142313",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "habanero-hundred",
+   "name": "Habanero Hundred",
+   "city": "Cat Spring",
+   "region": "Houston & Gulf Coast",
+   "month": "Aug",
+   "distances": [
+    "50K",
+    "100K",
+    "100 mi",
+    "135 mi"
+   ],
+   "buckets": [
+    "50K",
+    "100K",
+    "100 mile",
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Ranch loops at 7IL Ranch; billed as the hottest race in Texas",
+   "official": "https://www.habanerohundred.com/Race/TX/CatSpring/HabaneroHundred",
+   "signup": "https://runsignup.com/Race/TX/CatSpring/HabaneroHundred",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "conquer-the-canyon-trail-race",
+   "name": "Conquer the Canyon Trail Race",
+   "city": "Claude",
+   "region": "West Texas & Panhandle",
+   "month": "Sep",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Palo Duro Canyon rim and canyon trails",
+   "official": "https://www.perspectivepacing.com/conquer-the-canyon",
+   "signup": "https://runsignup.com/Race/TX/Claude/ConquertheCanyonTrailRace",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Sep 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "cross-timbers-trail-run",
+   "name": "Cross Timbers Trail Run",
+   "city": "Gordonville",
+   "region": "DFW & North Texas",
+   "month": "Sep",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Cross Timbers trails in Gordonville",
+   "official": "https://www.theactivejoe.com/crosstimbers",
+   "signup": "",
+   "ran": "",
+   "note": "Registration for the 2027 event opens in December 2026 on the official site.",
+   "signupNote": ""
+  },
+  {
+   "id": "great-springs-trail-race-natural-bridge-caverns",
+   "name": "Great Springs Trail Race – Natural Bridge Caverns",
+   "city": "San Antonio",
+   "region": "Hill Country & San Antonio",
+   "month": "Sep",
+   "distances": [
+    "Last-person-standing (backyard)",
+    "16 mi"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Last-person-standing course at Natural Bridge Caverns; Tejas Trails calls it the hardest in Texas",
+   "official": "https://www.tejastrails.com/caverns",
+   "signup": "https://runsignup.com/Race/TX/SanAntonio/GreatSpringsTrailRaceComalCaverns",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "hill-country-triple-trail-run",
+   "name": "Hill Country Triple Trail Run",
+   "city": "Burnet",
+   "region": "Austin & Central Texas",
+   "month": "Sep",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Hill Country trails",
+   "official": "https://www.perspectivepacing.com/hillcountrytriple",
+   "signup": "https://runsignup.com/Race/TX/Burnet/HillCountryTriple",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "labor-day-trail-challenge",
+   "name": "Labor Day Trail Challenge",
+   "city": "Cedar Creek",
+   "region": "Austin & Central Texas",
+   "month": "Sep",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Canyons, meadows and pine forest",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/CedarCreek/LABORDAYTRAILCHALLENGE5K10KHalfMarathon",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "paris-texas-marathon",
+   "name": "Paris Texas Marathon",
+   "city": "Paris",
+   "region": "East Texas & Piney Woods",
+   "month": "Sep",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Flat, fast trail of asphalt, soft ground and gravel",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Paris/ParisTexasMarathon",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "piney-woods-ultra",
+   "name": "Piney Woods Ultra",
+   "city": "Tyler",
+   "region": "East Texas & Piney Woods",
+   "month": "Sep",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling hills, roots and pine needles",
+   "official": "https://www.ultraexpeditions.com/piney-woods-ultra",
+   "signup": "",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "six-o-trail-run",
+   "name": "Six-O Trail Run",
+   "city": "Cleburne",
+   "region": "DFW & North Texas",
+   "month": "Sep",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Singletrack, ranch roads and open fields",
+   "official": "https://blazetrails.com/blaze-trails-running/six-o-trail-run/",
+   "signup": "https://ultrasignup.com/register.aspx?did=133252",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Sep 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "sky-island-trail-race",
+   "name": "Sky Island Trail Race",
+   "city": "Fort Davis",
+   "region": "West Texas & Panhandle",
+   "month": "Sep",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Davis Mountains sky island; singletrack and desert",
+   "official": "https://trailroots.com/sky-island",
+   "signup": "https://runsignup.com/Race/TX/FortDavis/SkyIsland",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "autumn-harvest",
+   "name": "Autumn Harvest",
+   "city": "Bastrop",
+   "region": "Austin & Central Texas",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling singletrack and wider trails",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Bastrop/TrailsByMoonlightOnLakeTravisHarvestMoon",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "cactus-rose-endurance-trail-race",
+   "name": "Cactus Rose Endurance Trail Race",
+   "city": "Bandera",
+   "region": "Hill Country & San Antonio",
+   "month": "Oct",
+   "distances": [
+    "50 mi",
+    "100 mi"
+   ],
+   "buckets": [
+    "50 mile",
+    "100 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rugged, technical Hill Country terrain; self-supported style",
+   "official": "https://www.tejastrails.com/cactus",
+   "signup": "https://runsignup.com/Race/Events/TX/Bandera/CactusRoseUltraTrailRelay",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "camino-de-los-muertos",
+   "name": "Camino De Los Muertos",
+   "city": "Lewisville / Little Elm",
+   "region": "DFW & North Texas",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "LLELA trails",
+   "official": "https://www.perspectivepacing.com/caminodelosmuertos",
+   "signup": "",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "caveman-challenge-at-waterloo-lake",
+   "name": "Caveman Challenge at Waterloo Lake",
+   "city": "Denison",
+   "region": "DFW & North Texas",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky trail sections",
+   "official": "",
+   "signup": "https://ultrasignup.com/register.aspx?did=137440",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "dana-peak-trail-run",
+   "name": "Dana Peak Trail Run",
+   "city": "Harker Heights",
+   "region": "Austin & Central Texas",
+   "month": "Oct",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky, hilly trails along Stillhouse Hollow Lake",
+   "official": "https://blazetrails.com/blaze-trails-running/dana-peak/",
+   "signup": "https://ultrasignup.com/register.aspx?did=144910",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "death-by-5k-tyler",
+   "name": "Death by 5K Tyler",
+   "city": "Tyler",
+   "region": "East Texas & Piney Woods",
+   "month": "Oct",
+   "distances": [
+    "24 hours (5K waves)"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "24-hour event run in 5K waves",
+   "official": "",
+   "signup": "https://runsignup.com/Race/Events/TX/Tyler/DeathBy5kTyler",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "fields-of-gold",
+   "name": "Fields of Gold",
+   "city": "Marble Falls",
+   "region": "Austin & Central Texas",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling hills, meadow trails and lakeside paths",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/MarbleFalls/FieldsOfGoldTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "frio-trio-endurance-festival",
+   "name": "Frio Trio Endurance Festival",
+   "city": "Leakey",
+   "region": "Hill Country & San Antonio",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Hill Country trails at Bushong Mountain Park; hilly",
+   "official": "https://www.tejastrails.com/friotrio-1",
+   "signup": "https://runsignup.com/Race/TX/Leakey/FrioTrioZeroEdition",
+   "ran": "",
+   "note": "The 2026 'Zero Edition' offered a Friday night 50K; the organizer says more races return in 2027.",
+   "signupNote": ""
+  },
+  {
+   "id": "galveston-ultra-trail",
+   "name": "Galveston Ultra Trail",
+   "city": "Galveston",
+   "region": "Houston & Gulf Coast",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Beach race along the Galveston shoreline",
+   "official": "https://www.trailracingovertexas.com/galveston",
+   "signup": "https://runsignup.com/Race/TX/Galveston/GalvestonUltraTrail",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "harvest-trail-running-festival",
+   "name": "Harvest Trail Running Festival",
+   "city": "Farmersville",
+   "region": "DFW & North Texas",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Flat, fast paved, dirt and crushed-gravel rail-trail",
+   "official": "https://www.texasoutlawrunning.com/harvest",
+   "signup": "https://ultrasignup.com/register.aspx?did=141326",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "inks-lake-trail-run-ruck",
+   "name": "Inks Lake Trail Run/Ruck",
+   "city": "Burnet",
+   "region": "Austin & Central Texas",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Hill Country trails around Inks Lake",
+   "official": "https://www.perspectivepacing.com/inks-lake-trail-run",
+   "signup": "https://runsignup.com/Race/TX/Burnet/InksLakeTrailRunRuck",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "lost-souls-trail-run",
+   "name": "Lost Souls Trail Run",
+   "city": "Smithville",
+   "region": "Austin & Central Texas",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky Hill Ranch, Smithville",
+   "official": "https://www.riseracingco.com/lost-souls-trail-run",
+   "signup": "https://runsignup.com/Race/Events/TX/Smithville/LostSoulsTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "martin-house-miler",
+   "name": "Martin House Miler",
+   "city": "Fort Worth",
+   "region": "DFW & North Texas",
+   "month": "Oct",
+   "distances": [
+    "48-hour",
+    "24-hour",
+    "36-hour",
+    "12-hour",
+    "6-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "2-mile gravel loop on the Trinity River trails",
+   "official": "https://www.riseracingco.com/martin-house-miler",
+   "signup": "https://ultrasignup.com/register.aspx?did=145383",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "mujeres-and-marigolds",
+   "name": "Mujeres and Marigolds",
+   "city": "Smithville",
+   "region": "Austin & Central Texas",
+   "month": "Oct",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Small climbs and rollers in the Lost Pines (women's-only race)",
+   "official": "https://www.riseracingco.com/mujeres-marigolds",
+   "signup": "https://ultrasignup.com/register.aspx?did=147102",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "oktoberfest-trail-run-festival",
+   "name": "Oktoberfest Trail Run Festival",
+   "city": "Farmersville",
+   "region": "DFW & North Texas",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Flat, fast paved and crushed-stone rail-trail",
+   "official": "https://www.ultraexpeditions.com/oktoberfest-trail-run",
+   "signup": "",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "palo-duro-trail-run",
+   "name": "Palo Duro Trail Run",
+   "city": "Amarillo",
+   "region": "West Texas & Panhandle",
+   "month": "Oct",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling singletrack, sand and rock in Palo Duro Canyon",
+   "official": "https://www.palodurotrailraces.com/pd-trail-run-50-mile-50k-25k/",
+   "signup": "https://ultrasignup.com/register.aspx?did=135783",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "sarr-rocky-horror-trail-run",
+   "name": "SARR Rocky Horror Trail Run",
+   "city": "San Antonio",
+   "region": "Hill Country & San Antonio",
+   "month": "Oct",
+   "distances": [
+    "53K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Trail loops in San Antonio",
+   "official": "",
+   "signup": "https://runsignup.com/Race/Events/TX/SanAntonio/RockyHorrorTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "south-texas-ultra",
+   "name": "South Texas Ultra",
+   "city": "Leakey",
+   "region": "Hill Country & San Antonio",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rugged, rocky ranch trails with a famous climb",
+   "official": "https://www.texasoutlawrunning.com/south",
+   "signup": "https://ultrasignup.com/register.aspx?did=147402",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "the-mammoth-trail-run",
+   "name": "The Mammoth Trail Run",
+   "city": "Glen Rose",
+   "region": "DFW & North Texas",
+   "month": "Oct",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling hills",
+   "official": "https://www.mammothrace.com/glenrose-tx",
+   "signup": "https://runsignup.com/Race/Events/TX/GlenRose/TheMammothAtHighHopeEnduranceRanch",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "trailway-trail-race",
+   "name": "Trailway Trail Race",
+   "city": "Somerville",
+   "region": "Austin & Central Texas",
+   "month": "Oct",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Canopied, rolling trails by Lake Somerville",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Somerville/TheTrailway",
+   "ran": "",
+   "note": "The organizer had not announced a 2027 date when we checked; the sign-up page shows the October 2026 edition.",
+   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "40-50-mile-challenge-tyler",
+   "name": "40/50 Mile Challenge (Tyler)",
+   "city": "Tyler",
+   "region": "East Texas & Piney Woods",
+   "month": "Nov",
+   "distances": [
+    "40 mi",
+    "50 mi"
+   ],
+   "buckets": [
+    "Other",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Loops at Tyler State Park",
+   "official": "",
+   "signup": "https://ultrasignup.com/register.aspx?did=135850",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Nov 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "austin-rattler-run",
+   "name": "Austin Rattler Run",
+   "city": "Burnet",
+   "region": "Austin & Central Texas",
+   "month": "Nov",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Singletrack and fire roads at Reveille Peak Ranch",
+   "official": "https://www.austinrattler.com/run/",
+   "signup": "https://www.austinrattler.com/registration/",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "barrier-island-ultra",
+   "name": "Barrier Island Ultra",
+   "city": "Port Aransas",
+   "region": "South Texas & Coast",
+   "month": "Nov",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Beach and sand course at Port Aransas",
+   "official": "https://www.ultraexpeditions.com/barrier-island-ultra",
+   "signup": "https://runsignup.com/Race/TX/PortAransas/BarrierIslandUltra",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Nov 2025 edition; check the race site for the next one."
+  },
+  {
+   "id": "big-tex-backyard-ultra",
+   "name": "Big Tex Backyard Ultra",
+   "city": "San Felipe",
+   "region": "Houston & Gulf Coast",
+   "month": "Nov",
+   "distances": [
+    "Backyard"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Wide, mostly crushed-gravel trails, minimal elevation change",
+   "official": "https://www.trailracingovertexas.com/bigtexbackyard",
+   "signup": "https://runsignup.com/Race/TX/SanFelipe/BigTexBackyardUltra",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Nov 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "big-texas-ultra",
+   "name": "Big Texas Ultra",
+   "city": "Johnson City",
+   "region": "Hill Country & San Antonio",
+   "month": "Nov",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rocky single and wide track at Pedernales Falls area",
+   "official": "https://www.texasoutlawrunning.com/bigtexas",
+   "signup": "https://ultrasignup.com/register.aspx?did=134983",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Nov 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "boerne-last-man-standing",
+   "name": "Boerne Last Man Standing",
+   "city": "Boerne",
+   "region": "Hill Country & San Antonio",
+   "month": "Nov",
+   "distances": [
+    "Backyard"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "Backyard-style format at Boerne City Park",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Boerne/BoerneLastManStanding",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "colorado-river-run",
+   "name": "Colorado River Run",
+   "city": "Cedar Creek",
+   "region": "Austin & Central Texas",
+   "month": "Nov",
+   "distances": [
+    "50K",
+    "50 mi",
+    "100 mi",
+    "250K"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile",
+    "100 mile",
+    "Other"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Singletrack and dirt paths with occasional technical sections",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/CedarCreek/ColoradoRiverTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "dinosaur-valley-endurance-run",
+   "name": "Dinosaur Valley Endurance Run",
+   "city": "Glen Rose",
+   "region": "DFW & North Texas",
+   "month": "Nov",
+   "distances": [
+    "100 mi",
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "100 mile",
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling, sustained ascents and descents; some technical, some runnable",
+   "official": "https://www.theactivejoe.com/dinosaurvalley",
+   "signup": "https://ultrasignup.com/register.aspx?did=133438",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Nov 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "el-monte-trail-run-50k-ultra",
+   "name": "El Monte Trail Run 50k Ultra",
+   "city": "Brownsville",
+   "region": "South Texas & Coast",
+   "month": "Nov",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Loops in the Brownsville area",
+   "official": "https://pmprpday1.redpodium.com/el-monte-trail-run-50k-ultra-10k",
+   "signup": "https://pmprpday1.redpodium.com/el-monte-trail-run-50k-ultra-10k",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "el-taco-loco",
+   "name": "El Taco Loco",
+   "city": "San Antonio",
+   "region": "Hill Country & San Antonio",
+   "month": "Nov",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Mostly singletrack with soft footing and loose gravel; 10-mile loops",
+   "official": "https://www.riseracingco.com/el-taco-loco",
+   "signup": "https://runsignup.com/Race/TX/SanAntonio/ElTacoLoco",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "love-never-ends-trail-run",
+   "name": "Love Never Ends Trail Run",
+   "city": "Mount Pleasant",
+   "region": "East Texas & Piney Woods",
+   "month": "Nov",
+   "distances": [
+    "50K",
+    "50 mi",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Pines, rolling countryside and winding trails",
+   "official": "https://loveneverendstrailrun.com/2027-6th-lne-trail-run",
+   "signup": "https://runsignup.com/Race/Events/TX/MtPleasant/LoveNeverEnds",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "mission-tejas-trail-run",
+   "name": "Mission Tejas Trail Run",
+   "city": "Grapeland",
+   "region": "East Texas & Piney Woods",
+   "month": "Nov",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Trail run in the Grapeland area of East Texas",
+   "official": "",
+   "signup": "https://runsignup.com/Race/Events/TX/Grapeland/MissionTejas",
+   "ran": "",
+   "note": "The sign-up page we found is the 2025 edition; look for the next edition on the race website.",
+   "signupNote": "Sign-up page found shows the Nov 2025 edition; check the race site for the next one."
+  },
+  {
+   "id": "mustang-marathon",
+   "name": "Mustang Marathon",
+   "city": "Marble Falls",
+   "region": "Austin & Central Texas",
+   "month": "Nov",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Road",
+   "terrainNote": "Paved country roads, out-and-back, rolling hills",
+   "official": "https://www.perspectivepacing.com/mustangmarathon",
+   "signup": "https://runsignup.com/Race/TX/MarbleFalls/HillCountryTrivium",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Nov 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "rockledge-rumble",
+   "name": "Rockledge Rumble",
+   "city": "Grapevine",
+   "region": "DFW & North Texas",
+   "month": "Nov",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Soft dirt paths to technical, rocky sections",
+   "official": "https://rockledgerumble.com/",
+   "signup": "https://ultrasignup.com/register.aspx?did=135710",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Nov 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "salmagundi-trail-race",
+   "name": "Salmagundi Trail Race",
+   "city": "Dripping Springs",
+   "region": "Austin & Central Texas",
+   "month": "Nov",
+   "distances": [
+    "52K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Double track, single track and jeep trail; rolling hills",
+   "official": "https://trailroots.com/salmagundi",
+   "signup": "https://runsignup.com/Race/Events/TX/DrippingSprings/SalmagundiTrailRace",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Nov 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "summit-backyard-ultra",
+   "name": "Summit Backyard Ultra",
+   "city": "Marble Falls",
+   "region": "Austin & Central Texas",
+   "month": "Nov",
+   "distances": [
+    "Backyard"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Backyard loops at Marble Falls",
+   "official": "https://www.perspectivepacing.com/summitbackyardultra",
+   "signup": "https://runsignup.com/Race/TX/MarbleFalls/SummitBackyardUltraLastPersonStanding",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "the-next-loop-endurance-series-tyler",
+   "name": "The Next Loop Endurance Series (Tyler)",
+   "city": "Tyler",
+   "region": "East Texas & Piney Woods",
+   "month": "Nov",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Winding singletrack and rolling hills; loop format",
+   "official": "https://www.everfurther.net/the-next-loop-tyler-nov",
+   "signup": "https://ultrasignup.com/register.aspx?did=135845",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Nov 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "wild-hare-trail-race",
+   "name": "Wild Hare Trail Race",
+   "city": "Warda",
+   "region": "Austin & Central Texas",
+   "month": "Nov",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "7.8-mile ranch loop; twisty bike-style trail plus open field",
+   "official": "https://www.tejastrails.com/wild",
+   "signup": "https://runsignup.com/Race/Register?raceId=75878",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "big-bastrop-backyard-ultra",
+   "name": "Big Bastrop Backyard Ultra",
+   "city": "Bastrop",
+   "region": "Austin & Central Texas",
+   "month": "Dec",
+   "distances": [
+    "Backyard"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Backyard loops on Lake Bastrop South Shore trails",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Bastrop/BigBastropBackyardUltra",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "brazos-bend-100",
+   "name": "Brazos Bend 100",
+   "city": "Needville",
+   "region": "Houston & Gulf Coast",
+   "month": "Dec",
+   "distances": [
+    "100 mi",
+    "100K"
+   ],
+   "buckets": [
+    "100 mile",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Nearly pancake-flat crushed gravel, shaded hiking and horse trails",
+   "official": "https://www.trailracingovertexas.com/brazos-100",
+   "signup": "https://runsignup.com/Race/TX/Needville/BrazosBend1002",
+   "ran": "Doug ran the 100K here in December 2025 (14:43), per his ultrarunning gear page.",
+   "note": "The 12th annual edition was December 5, 2026. Marathon and half marathon are also offered.",
+   "signupNote": "Sign-up page found shows the Dec 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "dallas-marathon-50k",
+   "name": "Dallas Marathon 50K",
+   "city": "Dallas",
+   "region": "DFW & North Texas",
+   "month": "Dec",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Road",
+   "terrainNote": "Run with the Dallas Marathon weekend",
+   "official": "https://dialtheday.com/races/dallas-marathon-50k-50k",
+   "signup": "https://raceroster.com/events/2026/115310/2026-bmw-dallas-marathon",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "dragon-trails-50k",
+   "name": "Dragon Trails 50K",
+   "city": "San Antonio",
+   "region": "Hill Country & San Antonio",
+   "month": "Dec",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Loop course in San Antonio",
+   "official": "",
+   "signup": "https://runsignup.com/Race/Events/TX/SanAntonio/DragonTrails10K",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "freight-train-200",
+   "name": "Freight Train 200",
+   "city": "Wolfe City",
+   "region": "DFW & North Texas",
+   "month": "Dec",
+   "distances": [
+    "200 mi",
+    "100 mi",
+    "50 mi"
+   ],
+   "buckets": [
+    "Other",
+    "100 mile",
+    "50 mile"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Flat, fast Northeast Texas Trail (rail-trail)",
+   "official": "https://sigmawolf.net/freight-train-200/",
+   "signup": "https://ultrasignup.com/register.aspx?did=141112",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Dec 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "godspeed",
+   "name": "GODSPEED",
+   "city": "Corpus Christi",
+   "region": "South Texas & Coast",
+   "month": "Dec",
+   "distances": [
+    "12-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "12-hour and 100-mile format in Corpus Christi",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/CorpusChristi/GODSPEED",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "isle-du-bois-trail-run",
+   "name": "Isle du Bois Trail Run",
+   "city": "Pilot Point",
+   "region": "DFW & North Texas",
+   "month": "Dec",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Singletrack with some technical roots and rocks; under 1,000 ft gain per loop",
+   "official": "https://blazetrails.com/blaze-trails-running/isle-du-bois/",
+   "signup": "https://ultrasignup.com/register.aspx?did=135713",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Dec 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "longhorn-last-person-standing",
+   "name": "Longhorn Last Person Standing",
+   "city": "Dripping Springs",
+   "region": "Austin & Central Texas",
+   "month": "Dec",
+   "distances": [
+    "Backyard"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Backyard loops with about 200 ft of climb each",
+   "official": "https://capstone.run/longhorn-lms",
+   "signup": "https://ultrasignup.com/event_waitlist.aspx?did=136963",
+   "ran": "",
+   "note": "",
+   "signupNote": "Sign-up page found shows the Dec 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "mosaic-trail-race",
+   "name": "Mosaic Trail Race",
+   "city": "Liberty Hill",
+   "region": "Austin & Central Texas",
+   "month": "Dec",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Canyon of the Eagles, Lake Buchanan",
+   "official": "https://www.tejastrails.com/mosaic",
+   "signup": "https://runsignup.com/Race/Events/TX/LibertyHill/MosaicTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "naughty-hog",
+   "name": "Naughty Hog",
+   "city": "Valley View",
+   "region": "DFW & North Texas",
+   "month": "Dec",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Dirt singletrack, rooty trails and ATV roads; hilly 15-mile loops",
+   "official": "https://www.texasoutlawrunning.com/naughty",
+   "signup": "https://ultrasignup.com/register.aspx?did=136177",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "perpetual-motion",
+   "name": "Perpetual Motion",
+   "city": "Grapevine",
+   "region": "DFW & North Texas",
+   "month": "Dec",
+   "distances": [
+    "12-hour",
+    "24-hour",
+    "6-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "Timed event (6, 12 and 24 hours) in Grapevine",
+   "official": "",
+   "signup": "https://runsignup.com/Race/Events/TX/Grapevine/PerpetualMotion",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "rudolph-and-roses",
+   "name": "Rudolph & Roses",
+   "city": "Tyler",
+   "region": "East Texas & Piney Woods",
+   "month": "Dec",
+   "distances": [
+    "50K",
+    "100K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Rolling hills, about 650 ft per 10K loop",
+   "official": "https://www.texasoutlawrunning.com/rudolph",
+   "signup": "https://ultrasignup.com/register.aspx?did=142370",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "snowdrop-ultra-55-hour-race",
+   "name": "Snowdrop ULTRA 55 Hour Race",
+   "city": "Missouri City",
+   "region": "Houston & Gulf Coast",
+   "month": "Dec",
+   "distances": [
+    "55-hour timed"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Road",
+   "terrainNote": "0.69-mile certified loop on crushed granite and pavement",
+   "official": "https://snowdropfoundation.org/ultra-55/",
+   "signup": "https://thedriven.net/event-registration/site.event_reg/eid/96794013467",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "star-of-texas-50-miler-holiday-victory-lap",
+   "name": "Star of Texas 50 Miler / Holiday Victory Lap",
+   "city": "Spicewood",
+   "region": "Austin & Central Texas",
+   "month": "Dec",
+   "distances": [
+    "50K",
+    "50 mi"
+   ],
+   "buckets": [
+    "50K",
+    "50 mile"
+   ],
+   "terrain": "Road",
+   "terrainNote": "Certified 1.64-mile paved loop at Pace Bend Park",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Spicewood/PaceBendMarathon",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "texas-double",
+   "name": "Texas Double",
+   "city": "Dallas",
+   "region": "DFW & North Texas",
+   "month": "Dec",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Road",
+   "terrainNote": "Concrete and asphalt course",
+   "official": "https://rtdtexas.com/index.php/texas-double/",
+   "signup": "https://runsignup.com/Race/TX/Dallas/TexasDouble",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "texmas-trail-race",
+   "name": "Texmas Trail Race",
+   "city": "Smithville",
+   "region": "Austin & Central Texas",
+   "month": "Dec",
+   "distances": [
+    "57K",
+    "104K"
+   ],
+   "buckets": [
+    "50K",
+    "100K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "7.1-mile loop of narrow paths and singletrack in the Lost Pines; some rocky sections",
+   "official": "https://www.riseracingco.com/texmas-trail-race",
+   "signup": "https://ultrasignup.com/register.aspx?did=133788",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  }
+ ]
+}
