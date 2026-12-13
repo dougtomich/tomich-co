@@ -29,6 +29,16 @@
   to = "/lifestyle/"
   status = 301
 
+[[redirects]]
+  from = "/kilimanjaro/operators"
+  to = "/kilimanjaro/operators/"
+  status = 301
+
+[[redirects]]
+  from = "/kilimanjaro/operators/about"
+  to = "/kilimanjaro/operators/about/"
+  status = 301
+
 # Custom 404
 # [[redirects]]
 #   from = "/*"
