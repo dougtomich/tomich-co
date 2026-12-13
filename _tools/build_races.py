@@ -107,7 +107,7 @@ def card(r):
     h3 = f'<a href="{e(link)}" target="_blank" rel="noopener noreferrer">{name_html}<span class="sr-only"> (race website opens in a new tab)</span></a>' if link else name_html
     badge = ""
     if ran:
-        badge = f'<span class="doug-ran" title="{e(r["ran"])}"><span aria-hidden="true">★</span> Doug ran this<span class="sr-only">. {e(r["ran"])}</span></span>'
+        badge = f'<span class="doug-ran" title="{e(r["ran"])}"><span aria-hidden="true">★</span> {e(r.get("badgeLabel") or "Doug ran this")}<span class="sr-only">. {e(r["ran"])}</span></span>'
     chips = "".join(f"<li>{e(d)}</li>" for d in r["distances"])
     terrain = e(r["terrain"]) + (": " + e(r["terrainNote"]) if r["terrainNote"] else "")
     notes = ""

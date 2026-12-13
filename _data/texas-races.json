@@ -2925,9 +2925,10 @@
    "terrainNote": "Nearly pancake-flat crushed gravel, shaded hiking and horse trails",
    "official": "https://www.trailracingovertexas.com/brazos-100",
    "signup": "https://runsignup.com/Race/TX/Needville/BrazosBend1002",
-   "ran": "Doug ran the 100K here in December 2025 (14:43), per his ultrarunning gear page.",
+   "ran": "Doug finished the 100K here in December 2025 (14:43). He came back for the 100-miler on December 5, 2026, and made it 53 miles before a DNF.",
    "note": "The 12th annual edition was December 5, 2026. Marathon and half marathon are also offered.",
-   "signupNote": "Sign-up page found shows the Dec 2026 edition; check the race site for the next one."
+   "signupNote": "Sign-up page found shows the Dec 2026 edition; check the race site for the next one.",
+   "badgeLabel": "Doug ran this: 100K finish, 100-mile DNF at mile 53"
   },
   {
    "id": "dallas-marathon-50k",
