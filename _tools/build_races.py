@@ -39,17 +39,16 @@ GA = """    <!-- Google tag (gtag.js) -->
       gtag('config', 'G-PMKMS0GTMC');
     </script>"""
 
-NAV = """  <header class="site-header">
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from site_nav import nav_links  # noqa: E402
+
+
+def nav(url_path):
+    return f"""  <header class="site-header">
     <a href="/" class="site-logo">tomich<em>.co</em></a>
     <nav class="site-nav" aria-label="Site">
-      <a href="/ultrarunning/" class="active">Ultrarunning</a>
-      <a href="/f3/">F3 Fitness</a>
-      <a href="/strength/">Strength</a>
-      <a href="/kilimanjaro/">Kilimanjaro</a>
-      <a href="/kilimanjaro/operators/">Kili Directory</a>
-      <a href="/lifestyle/">Lifestyle</a>
-      <a href="/shop/">Shop</a>
-      <a href="/about.html">About</a>
+{nav_links(url_path)}
     </nav>
   </header>"""
 
@@ -157,7 +156,7 @@ def build_index():
 
 <div class="page-wrapper">
 
-{NAV}
+{nav("/ultrarunning/races/")}
 
   <main class="main-content rd-wide">
     <div class="rdir">
@@ -221,7 +220,7 @@ def build_about():
 
 <div class="page-wrapper">
 
-{NAV}
+{nav("/ultrarunning/races/about/")}
 
   <main class="main-content rd-wide">
     <div class="rdir">

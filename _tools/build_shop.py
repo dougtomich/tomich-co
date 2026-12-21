@@ -14,6 +14,10 @@ To add a brand (e.g. the game): add a new entry to "lines".
 import json
 import pathlib
 from html import escape as e
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from site_nav import nav_links  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "_data" / "shop.json").read_text(encoding="utf-8"))
@@ -31,13 +35,6 @@ GA = """    <!-- Google tag (gtag.js) -->
       gtag('config', 'G-PMKMS0GTMC');
     </script>"""
 
-NAV = [("/ultrarunning/", "Ultrarunning"), ("/f3/", "F3 Fitness"), ("/strength/", "Strength"),
-       ("/kilimanjaro/", "Kilimanjaro"), ("/kilimanjaro/operators/", "Kili Directory"),
-       ("/lifestyle/", "Lifestyle"), ("/shop/", "Shop"), ("/bible/", "Bible Study"), ("/about.html", "About")]
-
-
-def nav():
-    return "\n".join(f'      <a href="{h}"{" class=\"active\"" if h == "/shop/" else ""}>{l}</a>' for h, l in NAV)
 
 
 def n_label(line):
@@ -110,7 +107,7 @@ def page(path, title, desc, body, lines, list_name):
   <header class="site-header">
     <a href="/" class="site-logo">tomich<em>.co</em></a>
     <nav class="site-nav">
-{nav()}
+{nav_links(path)}
     </nav>
   </header>
 
