@@ -387,3 +387,5 @@ img { max-width: 100%; height: auto; display: block; }
 .home-brands { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
 .home-brands span { background: var(--line); color: #fff; font-size: 0.85rem; font-weight: 600; padding: 0.3rem 0.75rem; border-radius: 999px; }
 @media (max-width: 800px) { .home-doors { grid-template-columns: 1fr; } }
+.home-books { margin: -0.75rem 0 1.5rem; font-size: 0.95rem; color: var(--color-text-secondary); }
+.home-books strong { color: var(--color-text); }
