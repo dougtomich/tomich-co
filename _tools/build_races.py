@@ -48,7 +48,7 @@ NAV = """  <header class="site-header">
       <a href="/kilimanjaro/">Kilimanjaro</a>
       <a href="/kilimanjaro/operators/">Kili Directory</a>
       <a href="/lifestyle/">Lifestyle</a>
-      <a href="/small-reps.html">Small Reps</a>
+      <a href="/shop/">Shop</a>
       <a href="/about.html">About</a>
     </nav>
   </header>"""

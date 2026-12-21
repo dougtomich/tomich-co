@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "title": "Shop",
+    "intro": "Small, practical tools I've built: 21-day challenges for the hard, human stuff and exam prep for Texas licenses. Checkout opens right here, and Payhip handles payment and delivers your download by email."
+  },
+  "lines": [
+    {
+      "id": "small-reps",
+      "name": "Small Reps",
+      "tagline": "Do-it-don't-just-read-it challenges for the hard, human stuff. 21 days, one small rep a day.",
+      "color": "#3450b4",
+      "store": "https://payhip.com/smallreps",
+      "products": [
+        {
+          "key": "Hsk86",
+          "name": "The 21-Day Comeback",
+          "price": "$11.99",
+          "blurb": "For runners who didn't reach the finish line, and anyone starting over after falling short.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1k9lsl5v5vftg5l11o74of1pi51a.png"
+        },
+        {
+          "key": "Ml6hr",
+          "name": "Saying No Without Guilt",
+          "price": "$14.99",
+          "blurb": "One five-minute rep a day, with a script for each, to say no clearly without over-explaining.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1k9qug51a176n1a1j1u8apob19c11a.png"
+        },
+        {
+          "key": "JoIU8",
+          "name": "How Hard to Push",
+          "price": "$14.99",
+          "blurb": "21 days of reps for the dad, not the kid. For fathers of middle schoolers stuck between pushing and backing off.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1k9qudb8a1l9q1l2di3f101u1dvl1a.png"
+        }
+      ]
+    },
+    {
+      "id": "license-ready",
+      "name": "License Ready",
+      "tagline": "Text-first exam prep for Texas licenses, built on the official exam outlines. Short lessons, printable guides and practice questions with explanations.",
+      "color": "#0f6b63",
+      "store": "https://payhip.com/licenseready",
+      "note": "Independent study courses. Not affiliated with or endorsed by TDLR, TCEQ, PSI or FSMTB.",
+      "products": [
+        {
+          "key": "MrkbN",
+          "name": "Texas Massage + MBLEx Exam Prep Bundle",
+          "price": "$79.00",
+          "blurb": "Both courses a Texas massage therapist needs: the national MBLEx and Texas jurisprudence.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1kaa7e8fjam2miloop1pr115tv7.png",
+          "badge": "Bundle"
+        },
+        {
+          "key": "EjCr9",
+          "name": "Texas Esthetician + Manicurist Exam Prep Bundle",
+          "price": "$59.00",
+          "blurb": "Both courses for the combined Texas esthetician and manicurist license.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1kaa7l6gb1bcf199319v31b6ke8d7.png",
+          "badge": "Bundle"
+        },
+        {
+          "key": "lchfP",
+          "name": "Texas Massage Therapist Exam Prep",
+          "price": "$59.00",
+          "blurb": "Lessons and practice questions for the Texas massage therapist exam.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1k9mlhr46131d1ffuh0k15ccthpc.png"
+        },
+        {
+          "key": "CVHS0",
+          "name": "MBLEx Massage Exam Prep",
+          "price": "$59.00",
+          "blurb": "Prep for the national MBLEx, organized by the exam's content outline.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1k9plo439jd012sh1jbq19pb66tc.png"
+        },
+        {
+          "key": "mcURI",
+          "name": "Texas Cosmetology Operator Exam Prep",
+          "price": "$59.00",
+          "blurb": "Lessons, practice questions and a full practice exam for the PSI written exam.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1ka8q4gd71f4t1si4srq1re6v3uc.png"
+        },
+        {
+          "key": "1CoJx",
+          "name": "Texas Barber Exam Prep",
+          "price": "$49.00",
+          "blurb": "Lessons, practice questions and a practice exam for the PSI barber written exam.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1ka84f309p9cn0t17gl13fm1kuc.png"
+        },
+        {
+          "key": "5aLg6",
+          "name": "Texas Esthetician Exam Prep",
+          "price": "$39.00",
+          "blurb": "Lessons and practice questions for the Texas esthetician written exam.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1k9ugatmj1iu850gh763g113dgc.png"
+        },
+        {
+          "key": "SRmI2",
+          "name": "Texas Manicurist (Nail Tech) Exam Prep",
+          "price": "$39.00",
+          "blurb": "Lessons, practice questions and two practice exams for the PSI nail tech exam.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1ka871f8s4pj10h615fn17o6156ac.png"
+        },
+        {
+          "key": "dlikU",
+          "name": "Texas Licensed Irrigator Exam Prep",
+          "price": "$99.00",
+          "blurb": "Hydraulics and design math, 30 TAC Chapter 344 rules and a full mock exam for the TCEQ irrigator exam.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1kab286sg9oj48s75l1dir1abfc.png"
+        }
+      ]
+    }
+  ]
+}
