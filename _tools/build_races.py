@@ -39,17 +39,16 @@ GA = """    <!-- Google tag (gtag.js) -->
       gtag('config', 'G-PMKMS0GTMC');
     </script>"""
 
-NAV = """  <header class="site-header">
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from site_nav import nav_links  # noqa: E402
+
+
+def nav(url_path):
+    return f"""  <header class="site-header">
     <a href="/" class="site-logo">tomich<em>.co</em></a>
     <nav class="site-nav" aria-label="Site">
-      <a href="/ultrarunning/" class="active">Ultrarunning</a>
-      <a href="/f3/">F3 Fitness</a>
-      <a href="/strength/">Strength</a>
-      <a href="/kilimanjaro/">Kilimanjaro</a>
-      <a href="/kilimanjaro/operators/">Kili Directory</a>
-      <a href="/lifestyle/">Lifestyle</a>
-      <a href="/small-reps.html">Small Reps</a>
-      <a href="/about.html">About</a>
+{nav_links(url_path)}
     </nav>
   </header>"""
 
@@ -157,11 +156,11 @@ def build_index():
 
 <div class="page-wrapper">
 
-{NAV}
+{nav("/ultrarunning/races/")}
 
   <main class="main-content rd-wide">
     <div class="rdir">
-      <nav class="rd-crumbs" aria-label="Breadcrumb"><a href="/ultrarunning/">Ultrarunning</a> <span aria-hidden="true">›</span> Texas race directory</nav>
+      <nav class="rd-crumbs" aria-label="Breadcrumb"><a href="/training/">Training</a> <span aria-hidden="true">›</span> Texas race directory</nav>
 
     <section class="rd-hero" aria-labelledby="page-title">
       <div><p class="eyebrow">Texas ultra &amp; trail race directory</p><h1 id="page-title">Find your next Texas ultra.</h1>
@@ -221,11 +220,11 @@ def build_about():
 
 <div class="page-wrapper">
 
-{NAV}
+{nav("/ultrarunning/races/about/")}
 
   <main class="main-content rd-wide">
     <div class="rdir">
-      <nav class="rd-crumbs" aria-label="Breadcrumb"><a href="/ultrarunning/">Ultrarunning</a> <span aria-hidden="true">›</span> <a href="/ultrarunning/races/">Texas race directory</a> <span aria-hidden="true">›</span> About &amp; methods</nav>
+      <nav class="rd-crumbs" aria-label="Breadcrumb"><a href="/training/">Training</a> <span aria-hidden="true">›</span> <a href="/ultrarunning/races/">Texas race directory</a> <span aria-hidden="true">›</span> About &amp; methods</nav>
       <div id="about-main" class="about-content" tabindex="-1">
     <p class="eyebrow">The project &amp; the research</p>
     <h1>About the Texas Race Directory</h1>
