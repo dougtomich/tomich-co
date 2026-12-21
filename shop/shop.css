@@ -2,18 +2,26 @@
 .shop .page-header { margin-bottom: 1.25rem; }
 .shop .page-header p { max-width: 46rem; line-height: 1.6; }
 
-.shop-jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
-.shop-jump a {
-  display: inline-flex; align-items: center; gap: 0.45rem;
-  padding: 0.4rem 0.9rem; border-radius: 999px;
-  border: 1.5px solid var(--line); color: var(--line);
-  font-size: 0.88rem; font-weight: 600;
+.shop-brands { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin-bottom: 2.5rem; }
+.shop-brand {
+  display: flex; flex-direction: column; gap: 0.15rem;
+  background: var(--line); color: #fff; border-radius: 12px; padding: 1rem 1.1rem;
+  transition: transform 0.15s, box-shadow 0.15s;
 }
-.shop-jump a span { background: var(--line); color: #fff; border-radius: 999px; font-size: 0.72rem; padding: 0 0.45rem; line-height: 1.5; }
-.shop-jump a:hover { background: var(--line); color: #fff; text-decoration: none; }
-.shop-jump a:hover span { background: #fff; color: var(--line); }
+.shop-brand:hover { color: #fff; text-decoration: none; transform: translateY(-2px); box-shadow: 0 6px 18px var(--color-card-shadow); }
+.shop-brand[aria-current="page"] { outline: 3px solid var(--color-text); outline-offset: 2px; }
+.shop-brand strong { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; }
+.shop-brand-for { font-size: 0.8rem; opacity: 0.85; }
+.shop-brand-n { font-size: 0.85rem; font-weight: 600; margin-top: 0.35rem; }
 
 .shop-line { margin-bottom: 3rem; scroll-margin-top: 1rem; }
+.shop-line-head h2 a, .shop-line-head h1 a { color: inherit; }
+.shop-line-page .shop-line-head h1 { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 0.3rem; }
+.shop-crumbs { font-size: 0.85rem; color: var(--color-text-secondary); margin: 0.5rem 0 1rem; }
+.shop-more { margin-top: 1rem; font-weight: 600; }
+.shop-more a { color: var(--line); }
+.shop-other-h { font-size: 1.1rem; font-weight: 700; margin: 0 0 0.75rem; }
+.shop-card-ph { display: flex; align-items: center; justify-content: center; height: 100%; color: #fff; font-weight: 800; font-size: 1.4rem; letter-spacing: -0.02em; opacity: 0.9; }
 .shop-line-head {
   background: var(--line); color: #fff;
   border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 1.25rem;
@@ -51,6 +59,7 @@ a.shop-buy:hover { filter: brightness(1.12); color: #fff; text-decoration: none;
 @media (max-width: 900px) { .shop-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) {
   .shop-grid { grid-template-columns: 1fr; }
+  .shop-brands { grid-template-columns: 1fr; }
   .shop-line-head { padding: 1rem 1.1rem; }
   .shop-line-head h2 { font-size: 1.3rem; }
 }

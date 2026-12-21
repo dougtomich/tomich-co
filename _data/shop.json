@@ -1,9 +1,27 @@
 {
   "meta": {
     "title": "Shop",
-    "intro": "Small, practical tools I've built: 21-day challenges for the hard, human stuff and exam prep for Texas licenses. Checkout opens right here, and Payhip handles payment and delivers your download by email."
+    "intro": "Three small brands I've built, each for a different kind of next step: a new career, a harder conversation, or a license exam. Checkout runs through Payhip, which handles payment and emails your download."
   },
   "lines": [
+    {
+      "id": "career-fluent",
+      "name": "Career Fluent",
+      "tagline": "Learn the language of your next career. Short courses with the vocabulary, thinking and interview answers hiring managers listen for.",
+      "for": "For college students and career changers",
+      "color": "#1f3b5c",
+      "store": "https://payhip.com/careerfluent",
+      "note": "Independent educational content. Not affiliated with any employer.",
+      "products": [
+        {
+          "key": "vPSCg",
+          "name": "Water Treatment Technical Sales Interview Prep",
+          "price": "$49.00",
+          "blurb": "Three sections, 150 scenario questions, a glossary and a complete sales framework for technical sales interviews in water treatment.",
+          "image": ""
+        }
+      ]
+    },
     {
       "id": "small-reps",
       "name": "Small Reps",
@@ -32,7 +50,8 @@
           "blurb": "21 days of reps for the dad, not the kid. For fathers of middle schoolers stuck between pushing and backing off.",
           "image": "https://pe56d.s3.amazonaws.com/o_1k9qudb8a1l9q1l2di3f101u1dvl1a.png"
         }
-      ]
+      ],
+      "for": "For personal growth and the hard conversations"
     },
     {
       "id": "license-ready",
@@ -107,7 +126,8 @@
           "blurb": "Hydraulics and design math, 30 TAC Chapter 344 rules and a full mock exam for the TCEQ irrigator exam.",
           "image": "https://pe56d.s3.amazonaws.com/o_1kab286sg9oj48s75l1dir1abfc.png"
         }
-      ]
+      ],
+      "for": "For Texas licensing exams"
     }
   ]
 }

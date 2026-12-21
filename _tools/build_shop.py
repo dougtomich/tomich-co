@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Build the tomich.co Shop page.
+"""Build the tomich.co Shop: a landing page plus one page per brand.
 
 Reads  _data/shop.json
-Writes shop/index.html  (shop/shop.css is a hand-written static file).
+Writes shop/index.html and shop/<brand-id>/index.html
+(shop/shop.css is a hand-written static file).
 
-To add a product: add one entry to the right line's "products" list in
-_data/shop.json (key = the code at the end of its payhip.com/b/ link), then run:
+To add a product: add one entry to the right brand's "products" list in
+_data/shop.json (key = the code at the end of its payhip.com/b/ link; image may
+be "" if the product has none yet), then run:
     python3 _tools/build_shop.py
-To add a product line (e.g. the game): add a new entry to "lines".
+To add a brand (e.g. the game): add a new entry to "lines".
 """
 import json
 import pathlib
@@ -18,6 +20,7 @@ DATA = json.loads((ROOT / "_data" / "shop.json").read_text(encoding="utf-8"))
 META = DATA["meta"]
 LINES = DATA["lines"]
 SITE = "https://tomich.co"
+PREVIEW = 3  # products shown per brand on the landing page
 
 GA = """    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-PMKMS0GTMC"></script>
@@ -34,18 +37,23 @@ NAV = [("/ultrarunning/", "Ultrarunning"), ("/f3/", "F3 Fitness"), ("/strength/"
 
 
 def nav():
-    out = []
-    for href, label in NAV:
-        cls = ' class="active"' if href == "/shop/" else ""
-        out.append(f'      <a href="{href}"{cls}>{label}</a>')
-    return "\n".join(out)
+    return "\n".join(f'      <a href="{h}"{" class=\"active\"" if h == "/shop/" else ""}>{l}</a>' for h, l in NAV)
+
+
+def n_label(line):
+    n = len(line["products"])
+    return f"{n} {'product' if n == 1 else 'products'}"
 
 
 def card(p, line):
     key = e(p["key"])
     badge = f'<span class="shop-badge">{e(p["badge"])}</span>' if p.get("badge") else ""
+    if p.get("image"):
+        img = f'<img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy" width="750" height="420">'
+    else:
+        img = f'<span class="shop-card-ph">{e(line["name"])}</span>'
     return f"""        <article class="shop-card">
-          <div class="shop-card-img"><img src="{e(p['image'])}" alt="{e(p['name'])}" loading="lazy" width="750" height="420"></div>
+          <div class="shop-card-img">{img}</div>
           <div class="shop-card-body">
             {badge}<h3>{e(p['name'])}</h3>
             <p>{e(p['blurb'])}</p>
@@ -57,67 +65,42 @@ def card(p, line):
         </article>"""
 
 
-def section(line):
-    cards = "\n".join(card(p, line) for p in line["products"])
-    note = f'\n      <p class="shop-note">{e(line["note"])}</p>' if line.get("note") else ""
-    return f"""    <section class="shop-line" id="{e(line['id'])}" style="--line: {e(line['color'])};">
-      <div class="shop-line-head">
-        <h2>{e(line['name'])}</h2>
-        <p>{e(line['tagline'])}</p>
-      </div>
-      <div class="shop-grid">
-{cards}
-      </div>{note}
-    </section>"""
-
-
-def jump():
-    chips = "\n".join(
-        f'      <a href="#{e(l["id"])}" style="--line: {e(l["color"])};">{e(l["name"])} <span>{len(l["products"])}</span></a>'
-        for l in LINES)
-    return f'    <nav class="shop-jump" aria-label="Product lines">\n{chips}\n    </nav>'
-
-
-def schema():
-    items = []
-    pos = 1
-    for line in LINES:
+def schema(lines, name):
+    items, pos = [], 1
+    for line in lines:
         for p in line["products"]:
-            items.append({
-                "@type": "ListItem", "position": pos,
-                "item": {
-                    "@type": "Product", "name": p["name"], "description": p["blurb"], "image": p["image"],
+            item = {"@type": "Product", "name": p["name"], "description": p["blurb"],
                     "brand": {"@type": "Brand", "name": line["name"]},
                     "offers": {"@type": "Offer", "price": p["price"].lstrip("$"), "priceCurrency": "USD",
-                               "availability": "https://schema.org/InStock",
-                               "url": f"https://payhip.com/b/{p['key']}"},
-                },
-            })
+                               "availability": "https://schema.org/InStock", "url": f"https://payhip.com/b/{p['key']}"}}
+            if p.get("image"):
+                item["image"] = p["image"]
+            items.append({"@type": "ListItem", "position": pos, "item": item})
             pos += 1
-    return json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": "tomich.co Shop",
-                       "itemListElement": items}, indent=2)
+    return json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": name, "itemListElement": items}, indent=2)
 
 
-html = f"""<!DOCTYPE html>
+def page(path, title, desc, body, lines, list_name):
+    return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shop — Small Reps challenges and License Ready exam prep | tomich.co</title>
-  <meta name="description" content="Small Reps 21-day challenges and License Ready Texas licensing exam prep courses. Secure checkout through Payhip with instant download.">
-  <link rel="canonical" href="{SITE}/shop/">
-  <meta property="og:title" content="Shop | tomich.co">
-  <meta property="og:description" content="Small Reps 21-day challenges and License Ready Texas exam prep.">
-  <meta property="og:url" content="{SITE}/shop/">
+  <title>{e(title)}</title>
+  <meta name="description" content="{e(desc)}">
+  <link rel="canonical" href="{SITE}{path}">
+  <meta property="og:title" content="{e(title)}">
+  <meta property="og:description" content="{e(desc)}">
+  <meta property="og:url" content="{SITE}{path}">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="shop.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/shop/shop.css">
 {GA}
   <script type="text/javascript" src="https://payhip.com/payhip.js"></script>
   <script type="application/ld+json">
-{schema()}
+{schema(lines, list_name)}
   </script>
 </head>
 <body>
@@ -132,16 +115,7 @@ html = f"""<!DOCTYPE html>
   </header>
 
   <main class="main-content shop">
-
-    <div class="page-header">
-      <h1>{e(META['title'])}</h1>
-      <p>{e(META['intro'])}</p>
-    </div>
-
-{jump()}
-
-{chr(10).join(section(l) for l in LINES)}
-
+{body}
   </main>
 
   <!-- ========== NEWSLETTER SIGNUP ========== -->
@@ -164,7 +138,7 @@ html = f"""<!DOCTYPE html>
 </div>
 
 <script>
-  // Count buy clicks per product line in Google Analytics.
+  // Count buy clicks per brand in Google Analytics.
   document.querySelectorAll('.shop-buy').forEach(function (b) {{
     b.addEventListener('click', function () {{
       if (window.gtag) gtag('event', 'begin_checkout', {{ item_id: b.dataset.product, item_list_id: b.dataset.line }});
@@ -176,5 +150,77 @@ html = f"""<!DOCTYPE html>
 </html>
 """
 
-(ROOT / "shop" / "index.html").write_text(html, encoding="utf-8")
-print(f"Wrote shop/index.html: {sum(len(l['products']) for l in LINES)} products in {len(LINES)} lines")
+
+def brand_tiles(current=None):
+    tiles = []
+    for l in LINES:
+        cur = ' aria-current="page"' if l["id"] == current else ""
+        tiles.append(f"""      <a class="shop-brand" href="/shop/{e(l['id'])}/" style="--line: {e(l['color'])};"{cur}>
+        <span class="shop-brand-for">{e(l.get('for', ''))}</span>
+        <strong>{e(l['name'])}</strong>
+        <span class="shop-brand-n">{n_label(l)} →</span>
+      </a>""")
+    return '    <nav class="shop-brands" aria-label="Brands">\n' + "\n".join(tiles) + "\n    </nav>"
+
+
+def line_head(l, h="h2", link=False):
+    name = f'<a href="/shop/{e(l["id"])}/">{e(l["name"])}</a>' if link else e(l["name"])
+    return f"""      <div class="shop-line-head">
+        <{h}>{name}</{h}>
+        <p>{e(l['tagline'])}</p>
+      </div>"""
+
+
+# ---------- Landing ----------
+sections = []
+for l in LINES:
+    shown = l["products"][:PREVIEW]
+    more = len(l["products"]) - len(shown)
+    more_link = (f'\n      <p class="shop-more"><a href="/shop/{e(l["id"])}/">See all {len(l["products"])} {e(l["name"])} products →</a></p>'
+                 if more > 0 else "")
+    sections.append(f"""    <section class="shop-line" id="{e(l['id'])}" style="--line: {e(l['color'])};">
+{line_head(l, link=True)}
+      <div class="shop-grid">
+{chr(10).join(card(p, l) for p in shown)}
+      </div>{more_link}
+    </section>""")
+
+landing = f"""
+    <div class="page-header">
+      <h1>{e(META['title'])}</h1>
+      <p>{e(META['intro'])}</p>
+    </div>
+
+{brand_tiles()}
+
+{chr(10).join(sections)}
+"""
+total = sum(len(l["products"]) for l in LINES)
+names = ", ".join(l["name"] for l in LINES)
+(ROOT / "shop" / "index.html").write_text(page(
+    "/shop/", "Shop | tomich.co",
+    f"Courses, challenges and exam prep from {names}. Secure checkout through Payhip with instant download.",
+    landing, LINES, "tomich.co Shop"), encoding="utf-8")
+
+# ---------- Brand pages ----------
+for l in LINES:
+    note = f'\n      <p class="shop-note">{e(l["note"])}</p>' if l.get("note") else ""
+    body = f"""
+    <p class="shop-crumbs"><a href="/shop/">Shop</a> / {e(l['name'])}</p>
+
+    <section class="shop-line shop-line-page" style="--line: {e(l['color'])};">
+{line_head(l, h="h1")}
+      <div class="shop-grid">
+{chr(10).join(card(p, l) for p in l['products'])}
+      </div>{note}
+    </section>
+
+    <h2 class="shop-other-h">More from the shop</h2>
+{brand_tiles(current=l['id'])}
+"""
+    out = ROOT / "shop" / l["id"] / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page(f"/shop/{l['id']}/", f"{l['name']} | tomich.co Shop", l["tagline"], body, [l],
+                        f"{l['name']} on tomich.co"), encoding="utf-8")
+
+print(f"Wrote shop/index.html and {len(LINES)} brand pages: {total} products")
