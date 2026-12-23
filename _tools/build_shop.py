@@ -221,3 +221,7 @@ for l in LINES:
                         f"{l['name']} on tomich.co"), encoding="utf-8")
 
 print(f"Wrote shop/index.html and {len(LINES)} brand pages: {total} products")
+
+# Re-add search/AI metadata (canonical, Open Graph, JSON-LD) to the rebuilt pages.
+import seo_head  # noqa: E402
+seo_head.main()
