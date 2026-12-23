@@ -309,3 +309,7 @@ if __name__ == "__main__":
     build_index()
     build_about()
     print(f"Built {N} races -> ultrarunning/races/index.html and about/index.html")
+
+# Re-add search/AI metadata (canonical, Open Graph, JSON-LD) to the rebuilt pages.
+import seo_head  # noqa: E402
+seo_head.main()

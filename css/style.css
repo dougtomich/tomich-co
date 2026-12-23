@@ -389,3 +389,10 @@ img { max-width: 100%; height: auto; display: block; }
 @media (max-width: 800px) { .home-doors { grid-template-columns: 1fr; } }
 .home-books { margin: -0.75rem 0 1.5rem; font-size: 0.95rem; color: var(--color-text-secondary); }
 .home-books strong { color: var(--color-text); }
+
+/* --- Quick answers (FAQ) --- */
+.faq { margin: 1rem 0 2.5rem; }
+.faq h2 { font-size: 1.3rem; font-weight: 700; margin-bottom: 0.75rem; }
+.faq details { border: 1px solid var(--color-border); border-radius: 10px; padding: 0.85rem 1.1rem; margin-bottom: 0.6rem; background: var(--color-bg); }
+.faq summary { font-weight: 600; cursor: pointer; }
+.faq details p { margin-top: 0.5rem; color: var(--color-text-secondary); font-size: 0.95rem; line-height: 1.6; }
