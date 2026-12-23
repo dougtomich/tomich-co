@@ -6,7 +6,7 @@
 - [Shop](https://tomich.co/shop/): all products from three brands, with checkout through Payhip
 - [Career Fluent](https://tomich.co/shop/career-fluent/): short courses that teach the vocabulary, thinking and interview answers for a new industry
 - [Small Reps](https://tomich.co/shop/small-reps/): 21-day personal development challenges, one small daily rep at a time
-- [License Ready](https://tomich.co/shop/license-ready/): text-first exam prep for Texas licenses (massage and MBLEx, esthetician, manicurist, cosmetology, barber, irrigator)
+- [License Ready](https://tomich.co/shop/license-ready/): text-first exam prep for Texas licenses (massage and MBLEx, esthetician, manicurist, cosmetology, barber, irrigator, water and wastewater operator, structural pest control) and national certifications (FAA Part 107 drone pilot, BCSP Associate Safety Professional)
 
 ## Field Tested gear
 - [Field Tested](https://tomich.co/field-tested/): overview of all gear pages
