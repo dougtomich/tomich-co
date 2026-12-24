@@ -45,6 +45,11 @@ CRUMBS = {
     "/disclaimer.html": [("Disclaimer", "/disclaimer.html")],
     "/privacy.html": [("Privacy", "/privacy.html")],
 }
+# License Ready exam guides (built by build_exams.py from _data/exams.json)
+_LR = [("Shop", "/shop/"), ("License Ready", "/shop/license-ready/"), ("Exam guides", "/exams/")]
+CRUMBS["/exams/"] = _LR
+for _x in json.loads((ROOT / "_data" / "exams.json").read_text(encoding="utf-8"))["exams"]:
+    CRUMBS[f"/exams/{_x['slug']}/"] = _LR + [(_x["short"], f"/exams/{_x['slug']}/")]
 GEAR = {"/ultrarunning/", "/f3/", "/kilimanjaro/", "/lifestyle/"}
 SKIP = {"small-reps.html", "404.html"}
 

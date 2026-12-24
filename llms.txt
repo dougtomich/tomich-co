@@ -8,6 +8,13 @@
 - [Small Reps](https://tomich.co/shop/small-reps/): 21-day personal development challenges, one small daily rep at a time
 - [License Ready](https://tomich.co/shop/license-ready/): text-first exam prep for Texas licenses (massage and MBLEx, esthetician, manicurist, cosmetology, barber, irrigator, water and wastewater operator, structural pest control) and national certifications (FAA Part 107 drone pilot, BCSP Associate Safety Professional)
 
+## Exam guides
+- [Exam guides](https://tomich.co/exams/): requirements, quick answers and a free 10-question practice quiz for each exam, checked against the agency's own pages
+- [Texas Class D Water and Wastewater Operator Exam](https://tomich.co/exams/texas-water-wastewater-operator/): A Texas Class D license is the entry-level operator license from the Texas Commission on Environmental Quality (TCEQ).
+- [Texas Structural Pest Control Technician Exam](https://tomich.co/exams/texas-structural-pest-control/): In Texas, structural pest control licenses come from the Texas Department of Agriculture (TDA).
+- [FAA Part 107 Drone Pilot Exam](https://tomich.co/exams/faa-part-107-drone-pilot/): To fly a drone commercially in the US you need an FAA Remote Pilot Certificate under Part 107.
+- [BCSP Associate Safety Professional (ASP) Exam](https://tomich.co/exams/bcsp-associate-safety-professional/): The Associate Safety Professional (ASP) is a certification from the Board of Certified Safety Professionals (BCSP), and it is a common step toward the Certified Safety Professional (CSP).
+
 ## Field Tested gear
 - [Field Tested](https://tomich.co/field-tested/): overview of all gear pages
 - [Ultrarunning gear](https://tomich.co/ultrarunning/): trail shoes, hydration, nutrition, watches and lights

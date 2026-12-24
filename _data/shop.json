@@ -131,28 +131,32 @@
           "name": "Texas Water & Wastewater Operator Exam Prep (Class D & C)",
           "price": "$99.00",
           "blurb": "34 lessons, 280 practice questions and two timed practice exams, one water and one wastewater, for the TCEQ Class D and C operator exams.",
-          "image": "https://pe56d.s3.amazonaws.com/o_1kabe3adlf3q1p19q0o1cd719g3c.png"
+          "image": "https://pe56d.s3.amazonaws.com/o_1kabe3adlf3q1p19q0o1cd719g3c.png",
+          "guide": "texas-water-wastewater-operator"
         },
         {
           "key": "heqFV",
           "name": "Texas Structural Pest Control Exam Prep (TDA)",
           "price": "$79.00",
-          "blurb": "34 lessons, 280 practice questions and two timed practice exams for the TDA structural pest control exam given by PSI.",
-          "image": "https://pe56d.s3.amazonaws.com/o_1kacavtcjhla17so1mrq5ah1jmtc.png"
+          "blurb": "34 lessons, 280 practice questions and two timed practice exams for the Texas Department of Agriculture structural pest control exams.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1kacavtcjhla17so1mrq5ah1jmtc.png",
+          "guide": "texas-structural-pest-control"
         },
         {
           "key": "sOcp0",
           "name": "FAA Part 107 Commercial Drone Pilot Exam Prep",
           "price": "$59.00",
           "blurb": "34 lessons, 280 practice questions, two mock exams and printable guides for the FAA Part 107 knowledge test.",
-          "image": "https://pe56d.s3.amazonaws.com/o_1kad59dvj1bhbk5mvk31ud519hac.png"
+          "image": "https://pe56d.s3.amazonaws.com/o_1kad59dvj1bhbk5mvk31ud519hac.png",
+          "guide": "faa-part-107-drone-pilot"
         },
         {
           "key": "g3fJc",
           "name": "BCSP Associate Safety Professional (ASP) Exam Prep",
           "price": "$179.00",
           "blurb": "38 lessons, 310 practice questions and two full-domain practice exams for the BCSP ASP exam.",
-          "image": "https://pe56d.s3.amazonaws.com/o_1kadhb1jstri11k57n010prpslc.png"
+          "image": "https://pe56d.s3.amazonaws.com/o_1kadhb1jstri11k57n010prpslc.png",
+          "guide": "bcsp-associate-safety-professional"
         }
       ],
       "for": "For Texas licenses and national certifications"
