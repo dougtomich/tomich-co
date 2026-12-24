@@ -24,6 +24,7 @@ NAV = [
 # URL prefix -> menu item it belongs to. Longest match wins.
 SECTIONS = {
     "/shop/": "/shop/",
+    "/exams/": "/shop/",
     "/field-tested/": "/field-tested/",
     "/ultrarunning/": "/field-tested/",
     "/f3/": "/field-tested/",

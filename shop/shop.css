@@ -63,3 +63,4 @@ a.shop-buy:hover { filter: brightness(1.12); color: #fff; text-decoration: none;
   .shop-line-head { padding: 1rem 1.1rem; }
   .shop-line-head h2 { font-size: 1.3rem; }
 }
+.shop-guide { font-size: 0.85rem; font-weight: 600; color: var(--line); margin: -0.5rem 0 1rem; }

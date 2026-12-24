@@ -1,0 +1,848 @@
+{
+  "checked": "December 23, 2026",
+  "exams": [
+    {
+      "slug": "texas-water-wastewater-operator",
+      "key": "grbsA",
+      "short": "Texas Class D Water & Wastewater Operator",
+      "title": "Texas Class D Water and Wastewater Operator Exam: Requirements, Format and Free Practice Quiz",
+      "description": "How to get a Texas Class D water or wastewater operator license from TCEQ: training, the 70% exam, fees, renewal, plus a free 10-question practice quiz.",
+      "h1": "Texas Class D Water and Wastewater Operator Exam",
+      "intro": "A Texas Class D license is the entry-level operator license from the Texas Commission on Environmental Quality (TCEQ). For either the water or the wastewater license you need a high school diploma or GED, no work experience, one TCEQ-approved basic training course, and a passing score of at least 70 percent on a computer-based exam.",
+      "facts": [
+        [
+          "Licensing agency",
+          "Texas Commission on Environmental Quality (TCEQ)"
+        ],
+        [
+          "Education",
+          "High school diploma or GED"
+        ],
+        [
+          "Experience",
+          "None required for Class D"
+        ],
+        [
+          "Required training",
+          "Water: Basic Water Operations and Resiliency Overview. Wastewater: Basic Wastewater Operation."
+        ],
+        [
+          "Application fee",
+          "$111, paid to TCEQ"
+        ],
+        [
+          "Passing score",
+          "70 percent"
+        ],
+        [
+          "Where you test",
+          "TCEQ-approved computer-based testing centers, which set their own testing fee"
+        ],
+        [
+          "License term",
+          "3 years"
+        ]
+      ],
+      "topics_intro": "TCEQ lists subject areas for the Class D exams that include:",
+      "topics": [
+        "Rules and regulations",
+        "Safety",
+        "Groundwater and surface water basics (water)",
+        "Storage and distribution (water)",
+        "Permits (wastewater)",
+        "Laboratory (wastewater)",
+        "Disinfection",
+        "Operator math"
+      ],
+      "faq": [
+        [
+          "Do I need experience to get a Texas Class D water operator license?",
+          "No. TCEQ requires no work experience for a Class D water or wastewater license. You need a high school diploma or GED, the required basic training course, and a passing exam score."
+        ],
+        [
+          "What score do I need to pass the TCEQ Class D exam?",
+          "TCEQ requires a minimum score of 70 percent on the Class D water and wastewater exams."
+        ],
+        [
+          "How much does a Texas Class D operator license cost?",
+          "TCEQ charges a $111 application fee for each license. The computer-based testing center charges its own testing fee, which varies by center."
+        ],
+        [
+          "What training do I need before the Class D exam?",
+          "For the water license, TCEQ lists Basic Water Operations and Resiliency Overview. For the wastewater license, it lists Basic Wastewater Operation. Courses must be TCEQ-approved."
+        ],
+        [
+          "How long is a Texas operator license good for?",
+          "TCEQ occupational licenses are valid for three years. Renewing takes 30 hours of continuing education, and for water operators at least 2 of those hours must be approved for resiliency. Some Class D licenses can't be renewed, depending on the type of system or plant."
+        ],
+        [
+          "Where do I take the Class D exam?",
+          "After TCEQ approves your application, you schedule the exam at a TCEQ-approved computer-based testing center. Results are given right away."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "One gallon of water weighs about how many pounds?",
+          "o": [
+            "7.48",
+            "8.34",
+            "62.4",
+            "2.31"
+          ],
+          "a": 1,
+          "why": "Water weighs about 8.34 pounds per gallon. 7.48 is gallons per cubic foot, 62.4 is pounds per cubic foot, and 2.31 is feet of head per psi."
+        },
+        {
+          "q": "A plant treats 0.5 million gallons per day and doses chlorine at 2 mg/L. About how many pounds of chlorine does it use per day?",
+          "o": [
+            "1 lb",
+            "4.2 lb",
+            "8.34 lb",
+            "16.7 lb"
+          ],
+          "a": 2,
+          "why": "Pounds per day = MGD × mg/L × 8.34, so 0.5 × 2 × 8.34 = 8.34 pounds per day."
+        },
+        {
+          "q": "A round tank is 20 feet across and 10 feet deep. About how many gallons does it hold?",
+          "o": [
+            "3,140",
+            "7,480",
+            "23,500",
+            "31,400"
+          ],
+          "a": 2,
+          "why": "Volume = 0.785 × 20² × 10 = 3,140 cubic feet. Times 7.48 gallons per cubic foot is about 23,500 gallons."
+        },
+        {
+          "q": "Water stands 115 feet above a pressure gauge. About what will the gauge read?",
+          "o": [
+            "23 psi",
+            "50 psi",
+            "115 psi",
+            "266 psi"
+          ],
+          "a": 1,
+          "why": "One psi equals 2.31 feet of water, so 115 ÷ 2.31 is about 50 psi."
+        },
+        {
+          "q": "Why do labs test water for total coliform bacteria?",
+          "o": [
+            "They give water a bad taste",
+            "They are an indicator that disease-causing organisms may be present",
+            "They corrode pipes",
+            "They use up chlorine faster than other bacteria"
+          ],
+          "a": 1,
+          "why": "Coliforms are indicator organisms. Finding them suggests the water may be contaminated and other harmful organisms could be present."
+        },
+        {
+          "q": "What does a 5-day BOD test measure in wastewater?",
+          "o": [
+            "The oxygen microorganisms use while breaking down organic matter",
+            "The amount of solids that settle in an hour",
+            "The chlorine left after disinfection",
+            "The ammonia in the effluent"
+          ],
+          "a": 0,
+          "why": "Biochemical oxygen demand is the oxygen used by microorganisms as they break down organic material, usually measured over 5 days at 20 °C."
+        },
+        {
+          "q": "What is the main job of a bar screen at the head of a wastewater plant?",
+          "o": [
+            "Kill pathogens",
+            "Remove rags and large debris that could damage pumps",
+            "Remove dissolved nitrogen",
+            "Thicken sludge"
+          ],
+          "a": 1,
+          "why": "Bar screens catch rags, sticks and other large debris so they don't clog or damage pumps and equipment downstream."
+        },
+        {
+          "q": "In the activated sludge process, what does MLSS stand for?",
+          "o": [
+            "Mixed liquor suspended solids",
+            "Maximum load of settled sludge",
+            "Minimum level of sludge solids",
+            "Measured liquid sample size"
+          ],
+          "a": 0,
+          "why": "Mixed liquor suspended solids is the concentration of solids, mostly microorganisms, in the aeration basin."
+        },
+        {
+          "q": "Before entering a confined space such as a wet well, what should be tested first?",
+          "o": [
+            "Flammable gas",
+            "Toxic gas",
+            "Oxygen level",
+            "Temperature"
+          ],
+          "a": 2,
+          "why": "Oxygen is checked first because the readings for flammable gas depend on enough oxygen being present, and low oxygen can kill quickly."
+        },
+        {
+          "q": "Why is hydrogen sulfide so dangerous to operators?",
+          "o": [
+            "It is always visible as a yellow cloud",
+            "At high levels it deadens your sense of smell, so you stop noticing it",
+            "It is lighter than air and rises away quickly",
+            "It only forms in drinking water tanks"
+          ],
+          "a": 1,
+          "why": "H₂S smells like rotten eggs at low levels, but higher levels knock out your sense of smell. It is also heavier than air, so it collects in low spaces."
+        }
+      ],
+      "sources": [
+        [
+          "TCEQ: Occupational Licenses, Water System Operators",
+          "https://www.tceq.texas.gov/licensing/licenses/waterlic"
+        ],
+        [
+          "TCEQ: Wastewater Treatment Plant and Collection System Operators",
+          "https://www.tceq.texas.gov/agency/licensing/licenses/wwlic"
+        ],
+        [
+          "TCEQ: Requirements for a Public Water System Operator License (PDF)",
+          "https://www.tceq.texas.gov/downloads/licensing/occupational/requirements/requirements-for-water-license.pdf"
+        ],
+        [
+          "TCEQ: Public Water System Operators, What Applicants Need to Know",
+          "https://www.tceq.texas.gov/licensing/licenses/waterworksntk"
+        ],
+        [
+          "TCEQ: Wastewater Operators, What Applicants Need to Know",
+          "https://www.tceq.texas.gov/licensing/licenses/wastewaterntk.html"
+        ],
+        [
+          "TCEQ: Occupational Licensing Exams",
+          "https://www.tceq.texas.gov/licensing/exams"
+        ]
+      ],
+      "not_affiliated": "TCEQ"
+    },
+    {
+      "slug": "texas-structural-pest-control",
+      "key": "heqFV",
+      "short": "Texas Structural Pest Control Technician",
+      "title": "Texas Structural Pest Control Technician Exam (TDA): Requirements, Fees and Free Practice Quiz",
+      "description": "How to get a Texas structural pest control technician license from TDA: required training, the $64 category exams, fees, renewal, plus a free 10-question practice quiz.",
+      "h1": "Texas Structural Pest Control Technician Exam",
+      "intro": "In Texas, structural pest control licenses come from the Texas Department of Agriculture (TDA). To move from apprentice to technician you complete 20 hours of classroom training in the general standards, 8 classroom hours and 40 on-the-job hours in each license category, and a technician training course, then pass a $64 exam in at least one category you trained in.",
+      "facts": [
+        [
+          "Licensing agency",
+          "Texas Department of Agriculture (TDA), Structural Pest Control Service"
+        ],
+        [
+          "General standards training",
+          "20 classroom hours, at least 2 hours in each of 10 subjects"
+        ],
+        [
+          "Category training",
+          "8 classroom hours and 40 on-the-job hours per category"
+        ],
+        [
+          "Before the exam",
+          "Complete a TDA-approved technician training course"
+        ],
+        [
+          "Application fee",
+          "$125 for apprentice registration and technician license"
+        ],
+        [
+          "Exam fee",
+          "$64 per category exam"
+        ],
+        [
+          "Retakes",
+          "As many as needed within 12 months"
+        ],
+        [
+          "Renewal training",
+          "8 hours of general standards training each calendar year"
+        ]
+      ],
+      "topics_intro": "TDA's 20-hour general standards training covers these 10 subjects:",
+      "topics": [
+        "Federal and state laws regulating structural pest control and pesticide application",
+        "Recognizing pests and pest damage",
+        "Pesticide labels and label comprehension",
+        "Pesticide safety",
+        "Environmental protection",
+        "Application equipment and techniques",
+        "Pesticide formulations and actions",
+        "Emergency procedures, cleanup and reporting spills and misapplication",
+        "Basic math, chemistry, toxicology and entomology",
+        "Non-chemical control, including biological, mechanical and integrated pest management"
+      ],
+      "faq": [
+        [
+          "Who issues structural pest control licenses in Texas?",
+          "The Texas Department of Agriculture (TDA), through its Structural Pest Control Service."
+        ],
+        [
+          "What training do I need for a Texas pest control technician license?",
+          "TDA requires 20 hours of classroom training in the general standards, plus 8 hours of classroom training and 40 hours of on-the-job training in each license category. You also complete a TDA-approved technician training course before the exam."
+        ],
+        [
+          "How much is the Texas pest control technician exam?",
+          "TDA lists the exam at $64 per category. The apprentice registration and technician license application is $125."
+        ],
+        [
+          "How many times can I retake the exam?",
+          "TDA says you may retest as many times as needed within a 12-month period. You must pass before your apprentice card expires, and the card is good for 12 months from your hire date."
+        ],
+        [
+          "Who gives the Texas structural pest control exams?",
+          "After TDA approves your application, TDA's page says to contact Metro Institute to schedule the exam."
+        ],
+        [
+          "What does it take to keep a technician license?",
+          "TDA requires 8 hours of verifiable general standards training each calendar year. A technician license expires on the same date as the license of the business or certified applicator it is tied to."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "Which signal word appears on the label of the most acutely toxic pesticides?",
+          "o": [
+            "Caution",
+            "Warning",
+            "Danger",
+            "Notice"
+          ],
+          "a": 2,
+          "why": "Danger marks the highest toxicity category. Warning is moderate, and Caution is the lowest."
+        },
+        {
+          "q": "A pesticide label is described as 'the law' because:",
+          "o": [
+            "It is written by the state",
+            "Using a product in a way the label doesn't allow is a violation of federal law",
+            "It expires every year",
+            "Only certified applicators may read it"
+          ],
+          "a": 1,
+          "why": "Under federal pesticide law, using a product in a way inconsistent with its labeling is illegal."
+        },
+        {
+          "q": "Pesticide A has an oral LD50 of 50 mg/kg. Pesticide B has an oral LD50 of 500 mg/kg. Which statement is true?",
+          "o": [
+            "A is more toxic than B",
+            "B is more toxic than A",
+            "They are equally toxic",
+            "LD50 says nothing about toxicity"
+          ],
+          "a": 0,
+          "why": "LD50 is the dose that kills half of the test animals. A lower number means less is needed, so the product is more toxic."
+        },
+        {
+          "q": "Which best describes integrated pest management (IPM)?",
+          "o": [
+            "Spraying on a fixed calendar schedule",
+            "Combining inspection, monitoring, exclusion, sanitation and targeted treatment",
+            "Using only organic products",
+            "Treating every room the same way"
+          ],
+          "a": 1,
+          "why": "IPM combines several methods and uses monitoring to decide when and where treatment is needed."
+        },
+        {
+          "q": "Mud tubes on a foundation wall are a sign of which pest?",
+          "o": [
+            "Drywood termites",
+            "Subterranean termites",
+            "Carpenter ants",
+            "Powderpost beetles"
+          ],
+          "a": 1,
+          "why": "Subterranean termites build mud tubes to travel between the soil and wood while staying protected from drying air."
+        },
+        {
+          "q": "The most common indoor cockroach, with two dark stripes behind its head, is the:",
+          "o": [
+            "American cockroach",
+            "Oriental cockroach",
+            "German cockroach",
+            "Smokybrown cockroach"
+          ],
+          "a": 2,
+          "why": "German cockroaches are small, live indoors, and have two dark parallel stripes on the shield behind the head."
+        },
+        {
+          "q": "Which insect goes through complete metamorphosis (egg, larva, pupa, adult)?",
+          "o": [
+            "Cockroach",
+            "Termite",
+            "Ant",
+            "Silverfish"
+          ],
+          "a": 2,
+          "why": "Ants have complete metamorphosis. Cockroaches and termites go from egg to nymph to adult, which is incomplete metamorphosis."
+        },
+        {
+          "q": "When a pesticide spills, what is the right order of steps?",
+          "o": [
+            "Clean up, contain, control",
+            "Control, contain, clean up",
+            "Contain, report, ignore",
+            "Dilute, wash, drain"
+          ],
+          "a": 1,
+          "why": "Control the spill to stop more from leaking, contain it so it doesn't spread, then clean it up."
+        },
+        {
+          "q": "Who may buy and use a restricted-use pesticide?",
+          "o": [
+            "Anyone over 18",
+            "Only certified applicators or people working under their supervision",
+            "Only homeowners",
+            "Only the manufacturer"
+          ],
+          "a": 1,
+          "why": "Restricted-use pesticides are limited to certified applicators and people working under their direct supervision."
+        },
+        {
+          "q": "Where do you find the personal protective equipment required for a pesticide application?",
+          "o": [
+            "On the product label",
+            "In the company's sales brochure",
+            "On the customer's invoice",
+            "It's left to the technician's preference"
+          ],
+          "a": 0,
+          "why": "The label lists the required protective equipment, and it is the minimum you must wear."
+        }
+      ],
+      "sources": [
+        [
+          "TDA: SPCS Technician and Apprentice Licensing",
+          "https://texasagriculture.gov/Regulatory-Programs/Pesticides/Structural-Pest-Control-Service/Structural-Pest-Control-Licensing/SPCS-Technician-and-Apprentice-Licensing"
+        ],
+        [
+          "TDA: Structural Pest Control Exams",
+          "https://texasagriculture.gov/Regulatory-Programs/Pesticides/Structural-Pest-Control-Service/Structural-Pest-Control-Exams"
+        ]
+      ],
+      "not_affiliated": "TDA"
+    },
+    {
+      "slug": "faa-part-107-drone-pilot",
+      "key": "sOcp0",
+      "short": "FAA Part 107 Remote Pilot",
+      "title": "FAA Part 107 Drone Pilot Exam: Format, Passing Score and Free Practice Quiz",
+      "description": "How the FAA Part 107 Remote Pilot knowledge test works: 60 questions, 2 hours, 70% to pass, who can take it, the steps to your certificate, plus a free 10-question practice quiz.",
+      "h1": "FAA Part 107 Drone Pilot Exam",
+      "intro": "To fly a drone commercially in the US you need an FAA Remote Pilot Certificate under Part 107. You get it by passing the Unmanned Aircraft General – Small (UAG) knowledge test at an FAA-approved testing center: 60 questions in 2 hours, with 70 percent needed to pass. After that you apply in IACRA and clear a TSA background check.",
+      "facts": [
+        [
+          "Certificate",
+          "FAA Remote Pilot Certificate (14 CFR Part 107)"
+        ],
+        [
+          "Test name",
+          "Unmanned Aircraft General – Small (UAG)"
+        ],
+        [
+          "Questions",
+          "60"
+        ],
+        [
+          "Time allowed",
+          "2 hours"
+        ],
+        [
+          "Passing score",
+          "70 percent"
+        ],
+        [
+          "Age",
+          "At least 16 for the certificate"
+        ],
+        [
+          "Where you test",
+          "FAA-approved Knowledge Testing Center"
+        ],
+        [
+          "Staying current",
+          "Free online recurrent training every 24 calendar months"
+        ]
+      ],
+      "topics_intro": "The FAA's sample questions for the UAG test cover:",
+      "topics": [
+        "Part 107 rules",
+        "Airspace and authorization",
+        "Sectional charts and airport information",
+        "Weather and its effects on drones",
+        "Loading and performance",
+        "Aeronautical decision-making and human factors",
+        "Operations, maintenance and emergency procedures",
+        "Registration, Remote ID and night operations"
+      ],
+      "faq": [
+        [
+          "How many questions are on the Part 107 test?",
+          "The FAA's Unmanned Aircraft General – Small (UAG) knowledge test has 60 questions, with 2 hours allowed."
+        ],
+        [
+          "What score do I need to pass the Part 107 exam?",
+          "The FAA requires a score of at least 70 percent on the UAG knowledge test."
+        ],
+        [
+          "How old do I have to be to get a Part 107 certificate?",
+          "The FAA requires remote pilots to be at least 16 years old and able to read, speak, write and understand English."
+        ],
+        [
+          "What happens after I pass the Part 107 test?",
+          "You complete FAA Form 8710-13 in IACRA using your knowledge test exam ID, then go through a TSA security background check. Once that clears, you can print a temporary certificate, and the permanent one comes by mail."
+        ],
+        [
+          "Does a Part 107 certificate expire?",
+          "To keep flying under Part 107 you must complete the FAA's free online recurrent training every 24 calendar months."
+        ],
+        [
+          "Can I use charts during the test?",
+          "Yes. Some questions refer to the FAA's airman knowledge testing supplement, FAA-CT-8080-2H, which you can view during the test."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "Without a waiver, what is the maximum altitude for a small drone under Part 107?",
+          "o": [
+            "200 feet above ground level",
+            "400 feet above ground level, or higher within 400 feet of a structure",
+            "500 feet above sea level",
+            "1,200 feet above ground level"
+          ],
+          "a": 1,
+          "why": "Part 107 limits flights to 400 feet above ground level, unless you stay within a 400-foot radius of a structure and no higher than 400 feet above its top."
+        },
+        {
+          "q": "What is the maximum groundspeed allowed under Part 107?",
+          "o": [
+            "50 mph",
+            "87 knots (100 mph)",
+            "120 knots",
+            "There is no limit"
+          ],
+          "a": 1,
+          "why": "Part 107 caps groundspeed at 87 knots, which is 100 mph."
+        },
+        {
+          "q": "What is the minimum flight visibility from the control station?",
+          "o": [
+            "1 statute mile",
+            "3 statute miles",
+            "5 statute miles",
+            "10 statute miles"
+          ],
+          "a": 1,
+          "why": "Part 107 requires at least 3 statute miles of flight visibility from the control station."
+        },
+        {
+          "q": "How far must a drone stay from clouds?",
+          "o": [
+            "500 feet below and 2,000 feet horizontally",
+            "1,000 feet below and 1 mile horizontally",
+            "Clear of clouds is enough",
+            "250 feet in any direction"
+          ],
+          "a": 0,
+          "why": "Part 107 requires staying at least 500 feet below clouds and 2,000 feet horizontally from them."
+        },
+        {
+          "q": "Within how many days must you report an accident to the FAA if it causes serious injury or more than $500 of damage to property other than the drone?",
+          "o": [
+            "24 hours",
+            "3 days",
+            "10 days",
+            "30 days"
+          ],
+          "a": 2,
+          "why": "Part 107 requires a report to the FAA within 10 days for those accidents."
+        },
+        {
+          "q": "Which alcohol rule applies to remote pilots?",
+          "o": [
+            "No drinking within 4 hours of flight",
+            "No drinking within 8 hours of flight, and a blood alcohol level under 0.04",
+            "A blood alcohol level under 0.08",
+            "No rule applies to drones"
+          ],
+          "a": 1,
+          "why": "You may not fly within 8 hours of drinking alcohol or with a blood alcohol concentration of 0.04 or more."
+        },
+        {
+          "q": "You want to fly in Class D airspace near an airport. What do you need?",
+          "o": [
+            "Nothing, if you stay under 400 feet",
+            "Authorization from air traffic control, for example through LAANC",
+            "Only a phone call to the airport manager",
+            "A private pilot certificate"
+          ],
+          "a": 1,
+          "why": "Flying in Class B, C, D or the surface area of Class E airspace requires ATC authorization, which is often granted through LAANC."
+        },
+        {
+          "q": "How often must a Part 107 remote pilot complete recurrent training?",
+          "o": [
+            "Every 12 calendar months",
+            "Every 24 calendar months",
+            "Every 5 years",
+            "Only once"
+          ],
+          "a": 1,
+          "why": "The FAA requires online recurrent training every 24 calendar months to keep your knowledge current."
+        },
+        {
+          "q": "Drones above what weight must be registered with the FAA?",
+          "o": [
+            "0.25 lb (113 g)",
+            "0.55 lb (250 g)",
+            "2 lb (907 g)",
+            "55 lb (25 kg)"
+          ],
+          "a": 1,
+          "why": "Drones weighing more than 0.55 pounds (250 grams) must be registered. Every drone flown under Part 107 must be registered."
+        },
+        {
+          "q": "What lighting does Part 107 require for flights at night?",
+          "o": [
+            "No lighting",
+            "Anti-collision lights visible for at least 3 statute miles",
+            "A white light under the drone only",
+            "Lights visible for 1 mile"
+          ],
+          "a": 1,
+          "why": "At night, the drone needs anti-collision lighting visible for at least 3 statute miles, with a flash rate that helps avoid a collision."
+        }
+      ],
+      "sources": [
+        [
+          "FAA: Become a Certificated Remote Pilot",
+          "https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot"
+        ],
+        [
+          "FAA: Airman Knowledge Testing Matrix (PDF)",
+          "https://www.faa.gov/sites/faa.gov/files/testing_matrix.pdf"
+        ],
+        [
+          "FAA: UAG Sample Questions (PDF)",
+          "https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/uag_questions.pdf"
+        ],
+        [
+          "FAA: Remote Pilot Airman Certification Standards (PDF)",
+          "https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf"
+        ]
+      ],
+      "not_affiliated": "the FAA"
+    },
+    {
+      "slug": "bcsp-associate-safety-professional",
+      "key": "g3fJc",
+      "short": "BCSP Associate Safety Professional (ASP)",
+      "title": "BCSP Associate Safety Professional (ASP) Exam: Eligibility, Fees, Domains and Free Practice Quiz",
+      "description": "How the BCSP Associate Safety Professional (ASP) exam works: eligibility, the $160 application and $350 exam fees, 5 hours, the ASP11 domain weights, plus a free 10-question practice quiz.",
+      "h1": "BCSP Associate Safety Professional (ASP) Exam",
+      "intro": "The Associate Safety Professional (ASP) is a certification from the Board of Certified Safety Professionals (BCSP), and it is a common step toward the Certified Safety Professional (CSP). You need a bachelor's degree in any field, or an associate degree in safety, health or environment, plus one year of safety experience. The application is $160, the exam is $350, and you get 5 hours to take it.",
+      "facts": [
+        [
+          "Certifying body",
+          "Board of Certified Safety Professionals (BCSP)"
+        ],
+        [
+          "Education",
+          "Bachelor's degree in any field, or an associate degree in safety, health or environment"
+        ],
+        [
+          "Experience",
+          "1 year of safety, health and environment work, at least half of it preventive and professional-level"
+        ],
+        [
+          "Application fee",
+          "$160"
+        ],
+        [
+          "Exam fee",
+          "$350"
+        ],
+        [
+          "Exam time",
+          "5 hours"
+        ],
+        [
+          "Window to pass",
+          "1 year after approval ($100 to extend)"
+        ],
+        [
+          "Recertification",
+          "Annual renewal fee and recertification points every 5 years"
+        ]
+      ],
+      "topics_intro": "BCSP's ASP11 exam blueprint weights the domains like this:",
+      "topics": [
+        "Safety Programs and Concepts, 25%",
+        "Fire Prevention and Protection, 12%",
+        "Industrial Hygiene and Occupational Health, 12%",
+        "Training, Education and Communication, 11%",
+        "Mathematical Calculations, 10%",
+        "Emergency Preparedness and Response, 10%",
+        "Ergonomics, 8%",
+        "Environmental Management, 7%",
+        "Legal, 5%"
+      ],
+      "faq": [
+        [
+          "What are the requirements for the ASP certification?",
+          "BCSP requires a bachelor's degree in any field, or an associate degree in safety, health or environment with at least 12 semester hours in the exam's domains, plus one year of safety, health and environment experience, at least half of it preventive and professional-level."
+        ],
+        [
+          "How much does the ASP exam cost?",
+          "BCSP lists a $160 application fee and a $350 exam fee."
+        ],
+        [
+          "How long is the ASP exam?",
+          "BCSP lists 5 hours for the ASP exam."
+        ],
+        [
+          "What is on the ASP exam?",
+          "The ASP11 blueprint covers nine domains. Safety Programs and Concepts is the largest at 25 percent, followed by Fire Prevention and Protection and Industrial Hygiene at 12 percent each."
+        ],
+        [
+          "How long do I have to pass the ASP exam after I'm approved?",
+          "BCSP gives you one year after approval to schedule and pass the exam. An extension costs $100."
+        ],
+        [
+          "How do I keep the ASP?",
+          "ASP holders pay an annual renewal fee and earn recertification points every five years."
+        ]
+      ],
+      "quiz": [
+        {
+          "q": "In the hierarchy of controls, which is the most effective way to reduce a hazard?",
+          "o": [
+            "Personal protective equipment",
+            "Administrative controls",
+            "Engineering controls",
+            "Elimination"
+          ],
+          "a": 3,
+          "why": "Removing the hazard entirely is the most effective control. PPE is the least effective because it depends on the worker."
+        },
+        {
+          "q": "The fire tetrahedron adds which element to heat, fuel and oxygen?",
+          "o": [
+            "Pressure",
+            "Moisture",
+            "Chemical chain reaction",
+            "Ignition source"
+          ],
+          "a": 2,
+          "why": "The fourth element is the self-sustaining chemical chain reaction, which some extinguishing agents interrupt."
+        },
+        {
+          "q": "A Class B fire involves:",
+          "o": [
+            "Ordinary combustibles like wood and paper",
+            "Flammable liquids and gases",
+            "Energized electrical equipment",
+            "Combustible metals"
+          ],
+          "a": 1,
+          "why": "In the US system, Class B covers flammable liquids and gases. A is ordinary combustibles, C is electrical, D is metals."
+        },
+        {
+          "q": "Under OSHA's noise standard, at what 8-hour average must an employer start a hearing conservation program?",
+          "o": [
+            "80 dBA",
+            "85 dBA",
+            "90 dBA",
+            "100 dBA"
+          ],
+          "a": 1,
+          "why": "85 dBA is the action level for a hearing conservation program. 90 dBA is the permissible exposure limit."
+        },
+        {
+          "q": "A site had 6 recordable injuries in 400,000 hours worked. What is its recordable incident rate?",
+          "o": [
+            "1.5",
+            "3.0",
+            "6.0",
+            "15.0"
+          ],
+          "a": 1,
+          "why": "Rate = cases × 200,000 ÷ hours worked, so 6 × 200,000 ÷ 400,000 = 3.0."
+        },
+        {
+          "q": "If you double your distance from a point source of radiation or sound, the intensity becomes:",
+          "o": [
+            "Half",
+            "One quarter",
+            "One eighth",
+            "Unchanged"
+          ],
+          "a": 1,
+          "why": "By the inverse square law, intensity falls with the square of distance, so doubling the distance cuts it to one quarter."
+        },
+        {
+          "q": "In the revised NIOSH lifting equation, what is the load constant?",
+          "o": [
+            "35 lb (16 kg)",
+            "51 lb (23 kg)",
+            "70 lb (32 kg)",
+            "100 lb (45 kg)"
+          ],
+          "a": 1,
+          "why": "The load constant is 51 pounds, or 23 kilograms. The other multipliers reduce it for the actual lift."
+        },
+        {
+          "q": "The lower explosive limit (LEL) is:",
+          "o": [
+            "The lowest temperature at which a liquid boils",
+            "The lowest concentration of a gas or vapor in air that can ignite",
+            "The most oxygen a space can hold",
+            "The smallest container that must be labeled"
+          ],
+          "a": 1,
+          "why": "Below the LEL, the mixture is too lean to burn. Between the LEL and the upper limit, it can ignite."
+        },
+        {
+          "q": "Two independent safety devices each fail 10% of the time. What is the chance both fail at once?",
+          "o": [
+            "0.1%",
+            "1%",
+            "10%",
+            "20%"
+          ],
+          "a": 1,
+          "why": "For independent events, multiply the probabilities: 0.10 × 0.10 = 0.01, or 1%."
+        },
+        {
+          "q": "Which ISO standard covers environmental management systems?",
+          "o": [
+            "ISO 9001",
+            "ISO 14001",
+            "ISO 45001",
+            "ISO 31000"
+          ],
+          "a": 1,
+          "why": "ISO 14001 is environmental management. ISO 9001 is quality, ISO 45001 is occupational health and safety, and ISO 31000 is risk management."
+        }
+      ],
+      "sources": [
+        [
+          "BCSP: Associate Safety Professional (ASP)",
+          "https://www.bcsp.org/associate-safety-professional-asp"
+        ],
+        [
+          "BCSP: Credentials At-A-Glance (PDF)",
+          "https://www.bcsp.org/hubfs/Downloads-PDFs-and-PPTs/BCSP-At-A-Glance.pdf"
+        ],
+        [
+          "BCSP: ASP11 Examination Blueprint (PDF)",
+          "https://www.bcsp.org/hubfs/Website/Blueprints-References/ASP-Blueprint.pdf"
+        ]
+      ],
+      "not_affiliated": "BCSP"
+    }
+  ]
+}

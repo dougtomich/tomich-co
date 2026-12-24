@@ -45,6 +45,8 @@ def n_label(line):
 def card(p, line):
     key = e(p["key"])
     badge = f'<span class="shop-badge">{e(p["badge"])}</span>' if p.get("badge") else ""
+    guide = (f'\n            <a class="shop-guide" href="/exams/{e(p["guide"])}/">Exam guide and free practice quiz →</a>'
+             if p.get("guide") else "")
     if p.get("image"):
         img = f'<img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy" width="750" height="420">'
     else:
@@ -53,7 +55,7 @@ def card(p, line):
           <div class="shop-card-img">{img}</div>
           <div class="shop-card-body">
             {badge}<h3>{e(p['name'])}</h3>
-            <p>{e(p['blurb'])}</p>
+            <p>{e(p['blurb'])}</p>{guide}
             <div class="shop-card-foot">
               <span class="shop-price">{e(p['price'])}</span>
               <a href="https://payhip.com/b/{key}" class="payhip-buy-button shop-buy" data-theme="none" data-product="{key}" data-method="overlay" data-line="{e(line['id'])}">Buy now</a>
