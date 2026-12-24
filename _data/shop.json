@@ -56,10 +56,10 @@
     {
       "id": "license-ready",
       "name": "License Ready",
-      "tagline": "Text-first exam prep for Texas licenses, built on the official exam outlines. Short lessons, printable guides and practice questions with explanations.",
+      "tagline": "Text-first exam prep for Texas licenses and national certifications, built on the official exam outlines. Short lessons, printable guides and practice questions with explanations.",
       "color": "#0f6b63",
       "store": "https://payhip.com/licenseready",
-      "note": "Independent study courses. Not affiliated with or endorsed by TDLR, TCEQ, PSI or FSMTB.",
+      "note": "Independent study courses. Not affiliated with or endorsed by TDLR, TCEQ, TDA, PSI, FSMTB, the FAA or BCSP.",
       "products": [
         {
           "key": "MrkbN",
@@ -125,9 +125,37 @@
           "price": "$99.00",
           "blurb": "Hydraulics and design math, 30 TAC Chapter 344 rules and a full mock exam for the TCEQ irrigator exam.",
           "image": "https://pe56d.s3.amazonaws.com/o_1kab286sg9oj48s75l1dir1abfc.png"
+        },
+        {
+          "key": "grbsA",
+          "name": "Texas Water & Wastewater Operator Exam Prep (Class D & C)",
+          "price": "$99.00",
+          "blurb": "34 lessons, 280 practice questions and two timed practice exams, one water and one wastewater, for the TCEQ Class D and C operator exams.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1kabe3adlf3q1p19q0o1cd719g3c.png"
+        },
+        {
+          "key": "heqFV",
+          "name": "Texas Structural Pest Control Exam Prep (TDA)",
+          "price": "$79.00",
+          "blurb": "34 lessons, 280 practice questions and two timed practice exams for the TDA structural pest control exam given by PSI.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1kacavtcjhla17so1mrq5ah1jmtc.png"
+        },
+        {
+          "key": "sOcp0",
+          "name": "FAA Part 107 Commercial Drone Pilot Exam Prep",
+          "price": "$59.00",
+          "blurb": "34 lessons, 280 practice questions, two mock exams and printable guides for the FAA Part 107 knowledge test.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1kad59dvj1bhbk5mvk31ud519hac.png"
+        },
+        {
+          "key": "g3fJc",
+          "name": "BCSP Associate Safety Professional (ASP) Exam Prep",
+          "price": "$179.00",
+          "blurb": "38 lessons, 310 practice questions and two full-domain practice exams for the BCSP ASP exam.",
+          "image": "https://pe56d.s3.amazonaws.com/o_1kadhb1jstri11k57n010prpslc.png"
         }
       ],
-      "for": "For Texas licensing exams"
+      "for": "For Texas licenses and national certifications"
     }
   ]
 }
