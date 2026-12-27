@@ -29,6 +29,7 @@
 - [Strength routine for ultrarunners](https://tomich.co/strength/): exercises, reps and how to do each
 
 ## Other
+- [Made in America Chemicals lookup](https://tomich.co/chemical-lookup/): free search of US chemical manufacturing sites by CAS number or name, from EPA Chemical Data Reporting
 - [Bible Word Study](https://tomich.co/bible/): original Greek and Hebrew meanings, Strong's numbers and key passages
 - [About](https://tomich.co/about.html)
 - [Affiliate disclosure](https://tomich.co/disclaimer.html)

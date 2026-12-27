@@ -1,0 +1,59 @@
+/* Made in America Chemicals lookup. Every rule is scoped under .cl so it cannot affect other tomich.co pages. */
+.cl{--ink:#1a1a2e;--muted:#566070;--blue:#2563eb;--blue2:#1d4ed8;--line:#e5e7eb;--mint:#eff6ff;color:var(--ink);font:16px/1.6 var(--font-sans)}
+.cl,.cl *{box-sizing:border-box}
+.cl [hidden]{display:none !important}
+.main-content.cl-wide{max-width:none;min-width:0}
+.cl > section{max-width:980px;margin:0 auto}
+.cl a{color:var(--blue);text-underline-offset:.2em}
+.cl a:hover{color:var(--blue2)}
+.cl :focus-visible{outline:3px solid #9c5a15;outline-offset:3px}
+.cl button,.cl input{font:inherit;color:inherit}
+.cl .skip-link{position:absolute;left:-9999px}
+.cl .skip-link:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:10}
+.cl .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cl .cl-hero{padding:3rem 0 1.5rem}
+.cl .eyebrow{font-size:.72rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin:0 0 .7rem}
+.cl h1{font-size:clamp(2rem,5.5vw,3.6rem);font-weight:800;letter-spacing:-.05em;line-height:1.08;margin:0 0 1rem;max-width:18ch}
+.cl h2{font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.2;letter-spacing:-.03em;margin:0 0 .5rem}
+.cl .cl-lede{font-size:1.15rem;max-width:60ch;margin:0 0 .6rem}
+.cl .cl-for{color:var(--muted);max-width:60ch;margin:0}
+.cl .cl-search{padding:1.5rem;border:1px solid var(--line);border-radius:14px;background:var(--mint)}
+.cl .cl-search label{font-weight:650;display:block;margin-bottom:.4rem}
+.cl .cl-searchrow{display:flex;gap:.6rem;flex-wrap:wrap}
+.cl .cl-searchrow input{flex:1 1 260px;padding:.8rem 1rem;border:1px solid #c7cdd6;border-radius:10px;font-size:1.1rem;background:#fff}
+.cl button[type=submit]{padding:.8rem 1.4rem;border:0;border-radius:10px;background:var(--blue);color:#fff;font-weight:650;cursor:pointer}
+.cl button[type=submit]:hover{background:var(--blue2)}
+.cl .cl-help{font-size:.88rem;color:var(--muted);margin:.5rem 0 0}
+.cl .cl-status{margin:.8rem 0 0;font-weight:550}
+.cl .cl-status:empty{display:none}
+.cl .cl-matches{list-style:none;padding:0;margin:.6rem 0 0;display:grid;gap:.4rem}
+.cl .cl-matches button{width:100%;text-align:left;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;display:flex;flex-wrap:wrap;gap:.3rem .8rem;align-items:baseline}
+.cl .cl-matches button:hover{border-color:var(--blue)}
+.cl .m-name{font-weight:650}
+.cl .m-cas{font-family:ui-monospace,Menlo,monospace;font-size:.9rem;color:var(--muted)}
+.cl .m-n{font-size:.85rem;color:var(--muted);margin-left:auto}
+.cl .cl-result{margin-top:1.5rem;padding:1.5rem;border:1px solid var(--line);border-radius:14px;background:#fff}
+.cl .cl-id{font-family:ui-monospace,Menlo,monospace;color:var(--muted);margin:0 0 1rem}
+.cl .cl-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem;margin:0 0 1rem}
+.cl .cl-facts div{padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;background:#fafbfc}
+.cl .cl-facts dt{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.cl .cl-facts dd{margin:.2rem 0 0;font-weight:650}
+.cl .cl-tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.cl .cl-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.cl .cl-table th,.cl .cl-table td{padding:.6rem .8rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cl .cl-table th{background:#f8f9fa;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.cl .cl-table tr:last-child td{border-bottom:0}
+.cl .cl-site{display:block;font-size:.85rem;color:var(--muted)}
+.cl .cl-muted,.cl .cl-yr{color:var(--muted);font-weight:400}
+.cl .cl-toggle{font-size:.92rem}
+.cl .cl-small{font-size:.85rem;color:var(--muted)}
+.cl .cl-cta{margin-top:2rem;padding:1.8rem 1.5rem;border-radius:14px;background:#1a1a2e;color:#fff}
+.cl .cl-cta h2{color:#fff}
+.cl .cl-cta p{color:#d7dbe3}
+.cl .cl-cta a{color:#9ec1ff}
+.cl .cl-ctaform{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.cl .cl-ctaform input[type=email]{flex:1 1 260px;padding:.8rem 1rem;border:0;border-radius:10px;background:#fff;color:var(--ink)}
+.cl .cl-cta .cl-help{color:#d7dbe3}
+.cl .cl-about{padding:2rem 0 3rem}
+.cl .cl-about ul{padding-left:1.3rem}
+.cl .cl-about li{margin:.4rem 0}

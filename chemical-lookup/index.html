@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Made in America Chemicals: Free US Manufacturer Lookup by CAS Number | Tomich.co</title>
+  <meta name="description" content="Free lookup of US chemical manufacturers by CAS number or chemical name. See every US site on record with EPA, plant city and state, and reported production volume band, from EPA Chemical Data Reporting.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tomich.co/chemical-lookup/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tomich.co">
+  <meta property="og:title" content="Made in America Chemicals: free US manufacturer lookup">
+  <meta property="og:description" content="Who makes your raw material in the US? Search by CAS number or chemical name. Free, from EPA Chemical Data Reporting.">
+  <meta property="og:url" content="https://tomich.co/chemical-lookup/">
+  <meta property="og:image" content="https://tomich.co/images/og-default.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/chemical-lookup/lookup.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PMKMS0GTMC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-PMKMS0GTMC');
+    </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Made in America Chemicals lookup", "url": "https://tomich.co/chemical-lookup/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Look up US manufacturers of a chemical by CAS number or name, from EPA Chemical Data Reporting.", "publisher": {"@type": "Organization", "name": "Tomich LLC", "url": "https://tomich.co/"}}</script>
+</head>
+<body>
+<div class="cl"><a class="skip-link" href="#lookup">Skip to the lookup</a></div>
+
+<div class="page-wrapper">
+
+  <header class="site-header">
+    <a href="/" class="site-logo">tomich<em>.co</em></a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="/shop/">Shop</a>
+      <a href="/field-tested/">Field Tested</a>
+      <a href="/training/">Training</a>
+      <a href="/bible/">Bible Study</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="main-content cl-wide">
+    <div class="cl">
+
+      <section class="cl-hero">
+        <p class="eyebrow">Made in America Chemicals · Free beta</p>
+        <h1>Who makes your raw material in the US?</h1>
+        <p class="cl-lede">Enter a CAS number or chemical name. You'll see every US site that reported it to EPA, where the plant is, and how much it reported making.</p>
+        <p class="cl-for">Built for coatings, adhesives and personal care formulators who need a second source without a $50K data subscription.</p>
+      </section>
+
+      <section id="lookup" class="cl-search" aria-label="Chemical lookup">
+        <form id="search-form" role="search" autocomplete="off">
+          <label for="q">CAS number or chemical name</label>
+          <div class="cl-searchrow">
+            <input id="q" name="q" type="search" placeholder="e.g. 108-88-3 or toluene" spellcheck="false" aria-describedby="q-help">
+            <button type="submit">Look up</button>
+          </div>
+          <p id="q-help" class="cl-help">Dashes in the CAS number are optional. Trade names work where we've mapped them to a CAS number.</p>
+        </form>
+        <p id="status" class="cl-status" role="status" aria-live="polite"></p>
+        <ul id="matches" class="cl-matches" hidden></ul>
+      </section>
+
+      <section id="result" class="cl-result" hidden aria-live="polite"></section>
+
+      <section id="alerts" class="cl-cta" aria-labelledby="cta-h">
+        <h2 id="cta-h">Get monthly alerts when your chemicals' supply status changes — free beta.</h2>
+        <p>Tell us which raw materials you buy. We'll email you when a US source is added, drops off, or changes its reported volume.</p>
+        <!-- TODO(Doug): choose where sign-ups go (beehiiv, Tally or other) and set data-endpoint.
+             Until then this form sends nothing anywhere; it only shows a note. -->
+        <form id="alerts-form" class="cl-ctaform" data-endpoint="" novalidate>
+          <label for="alert-email" class="sr-only">Work email</label>
+          <input id="alert-email" name="email" type="email" required placeholder="you@company.com" autocomplete="email">
+          <input id="alert-cas" name="cas" type="hidden" value="">
+          <button type="submit">Join the free beta</button>
+        </form>
+        <p id="alerts-msg" class="cl-help" role="status" aria-live="polite"></p>
+        <p class="cl-small">Free. One email a month. Unsubscribe anytime. See our <a href="/privacy.html">privacy policy</a>.</p>
+      </section>
+
+      <section class="cl-about" aria-labelledby="about-h">
+        <h2 id="about-h">Where this data comes from</h2>
+        <p>Every result comes from the public version of EPA's <a href="https://www.epa.gov/chemical-data-reporting" target="_blank" rel="noopener noreferrer">Chemical Data Reporting (CDR)</a> database. Under the Toxic Substances Control Act, US sites that make or import a listed chemical above a set volume report it to EPA every four years.</p>
+        <p id="vintage">Data vintage loads with the lookup.</p>
+        <ul>
+          <li><strong>Volumes are bands, not exact figures.</strong> We group each site's reported pounds into a range. Many companies claim their volume as confidential business information (CBI), and the page says so when they do.</li>
+          <li><strong>The list can be incomplete.</strong> Sites below the reporting threshold, and identities a company claims as confidential, are not in the public data. Some chemicals appear only under an EPA accession number.</li>
+          <li><strong>It's a starting point.</strong> A site on this list reported the chemical for the years shown. Confirm current supply with the producer before you qualify a source.</li>
+          <li><strong>Trade names</strong> are not in CDR. Where a trade name works, it's because we mapped it to a CAS number ourselves.</li>
+        </ul>
+        <p class="cl-small">Tomich LLC is not affiliated with EPA. Nothing here is a recommendation of any supplier.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="/about.html">About</a>
+      <a href="/disclaimer.html">Disclaimer</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="mailto:doug@tomich.co">Contact</a>
+    </div>
+    <p>&copy; 2026 Tomich LLC. All rights reserved.</p>
+  </footer>
+
+</div>
+  <script src="/chemical-lookup/app.js" defer></script>
+</body>
+</html>
