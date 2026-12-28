@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastChecked": "2026-12-12",
-  "lastCheckedLabel": "December 12, 2026",
-  "count": 152
+  "lastChecked": "2026-12-28",
+  "lastCheckedLabel": "December 28, 2026",
+  "count": 164
  },
  "races": [
   {
@@ -250,6 +250,46 @@
    "signupNote": "Sign-up page found shows the Jan 2026 edition; check the race site for the next one."
   },
   {
+   "id": "twentythree-ranch-last-man-standing",
+   "name": "TwentyThree Ranch Last Man Standing",
+   "city": "Dripping Springs",
+   "region": "Austin & Central Texas",
+   "month": "Jan",
+   "distances": [
+    "Backyard"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "Last-man-standing race at TwentyThree Ranch; 4.167-mile laps, one each hour",
+   "official": "https://www.twentythreeranch.com/events/last-man-standing",
+   "signup": "https://ultrasignup.com/register.aspx?did=145396",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "around-the-hedges-backyard-ultra",
+   "name": "Around the Hedges Backyard Ultra",
+   "city": "Houston",
+   "region": "Houston & Gulf Coast",
+   "month": "Feb",
+   "distances": [
+    "Backyard"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Mixed",
+   "terrainNote": "Flat 4.167-mile hourly loop around Rice University's Outer Loop trail and campus; packed gravel, dirt and pavement",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Houston/AroundTheHedgesBackyardUltraRiceUniversity",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
    "id": "cowtown-ultra",
    "name": "Cowtown Ultra",
    "city": "Fort Worth",
@@ -441,7 +481,7 @@
    "official": "https://www.texasoutlawrunning.com/roberts100",
    "signup": "https://ultrasignup.com/register.aspx?did=143872",
    "ran": "",
-   "note": "",
+   "note": "The organizer's site and UltraSignup say the 2027 edition has been cancelled.",
    "signupNote": ""
   },
   {
@@ -486,6 +526,47 @@
    "terrainNote": "Marked trail course; a 5K lap every hour on the hour for 6, 12 or 24 hours",
    "official": "https://race.runoutlast.com/houston",
    "signup": "https://race.runoutlast.com/houston",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "outlast-padre-island",
+   "name": "Outlast Padre Island",
+   "city": "Corpus Christi",
+   "region": "South Texas & Coast",
+   "month": "Feb",
+   "distances": [
+    "6-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Marked trail course; a 5K lap every hour on the hour for 6 hours",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/CorpusChristi/OUTLASTPADREISLAND",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "outlast-waco",
+   "name": "Outlast Waco",
+   "city": "Waco",
+   "region": "Austin & Central Texas",
+   "month": "Feb",
+   "distances": [
+    "6-hour",
+    "12-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Marked trail course; a 5K lap every hour on the hour for 6 or 12 hours",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Waco/OUTLASTWACO",
    "ran": "",
    "note": "",
    "signupNote": ""
@@ -635,6 +716,26 @@
    "ran": "",
    "note": "",
    "signupNote": "Sign-up page found shows the Mar 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "three-chaparrals-trail-run",
+   "name": "3 Chaparrals 3/6 Hour Trail Run",
+   "city": "Canyon",
+   "region": "West Texas & Panhandle",
+   "month": "Mar",
+   "distances": [
+    "6-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Fixed-time race on a 4-mile loop in Palo Duro Canyon State Park; parts of the course are technical",
+   "official": "",
+   "signup": "https://ultrasignup.com/register.aspx?did=148515",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
   },
   {
    "id": "bluebonnet-trail-run",
@@ -805,6 +906,28 @@
    "signupNote": ""
   },
   {
+   "id": "outlast-san-antonio",
+   "name": "Outlast San Antonio",
+   "city": "San Antonio",
+   "region": "Hill Country & San Antonio",
+   "month": "Mar",
+   "distances": [
+    "6-hour",
+    "12-hour",
+    "24-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Marked trail course; a 5K lap every hour on the hour for 6, 12 or 24 hours",
+   "official": "https://race.runoutlast.com/san-antonio",
+   "signup": "https://race.runoutlast.com/san-antonio",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
    "id": "prickly-pear",
    "name": "Prickly Pear",
    "city": "San Antonio",
@@ -820,6 +943,26 @@
    "terrainNote": "Mostly flat, fast singletrack at McAllister Park",
    "official": "",
    "signup": "https://runsignup.com/Race/TX/SanAntonio/PricklyPearTrailRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "resurgence-trail-run",
+   "name": "Resurgence Trail Run",
+   "city": "Harlingen",
+   "region": "South Texas & Coast",
+   "month": "Mar",
+   "distances": [
+    "50K"
+   ],
+   "buckets": [
+    "50K"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Shaded trails and winding singletrack at Arroyo Park",
+   "official": "https://www.perspectivepacing.com/resurgencetrailrun",
+   "signup": "https://runsignup.com/Race/TX/Harlingen/ResurgenceTrailRun",
    "ran": "",
    "note": "",
    "signupNote": ""
@@ -967,6 +1110,26 @@
    "terrainNote": "2-mile gravel loop on the Trinity River trails",
    "official": "https://www.riseracingco.com/battle-at-the-brewery",
    "signup": "https://ultrasignup.com/register.aspx?did=147107",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "boerne-last-man-standing-spring",
+   "name": "Boerne Last Man Standing (Spring)",
+   "city": "Boerne",
+   "region": "Hill Country & San Antonio",
+   "month": "Apr",
+   "distances": [
+    "Backyard"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "Backyard-style format at Joshua Springs Park; self-supported",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Boerne/BoerneLastManStandingSpring",
    "ran": "",
    "note": "",
    "signupNote": ""
@@ -1165,26 +1328,6 @@
    "signupNote": ""
   },
   {
-   "id": "monkey-butt-mayhem",
-   "name": "Monkey Butt Mayhem",
-   "city": "Gordonville",
-   "region": "DFW & North Texas",
-   "month": "Apr",
-   "distances": [
-    "6-hour"
-   ],
-   "buckets": [
-    "Timed"
-   ],
-   "terrain": "Trail",
-   "terrainNote": "Hilly Cross Timbers trails with a steep 20% grade hill",
-   "official": "https://www.theactivejoe.com/monkey-butt-mayhem",
-   "signup": "https://ultrasignup.com/register.aspx?did=134936",
-   "ran": "",
-   "note": "",
-   "signupNote": "Sign-up page found shows the Apr 2026 edition; check the race site for the next one."
-  },
-  {
    "id": "pandoras-box-of-rox",
    "name": "Pandora's Box of Rox",
    "city": "Burnet",
@@ -1243,6 +1386,26 @@
    "ran": "",
    "note": "",
    "signupNote": "Sign-up page found shows the Apr 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "twentythree-ranch-last-man-standing-ii",
+   "name": "TwentyThree Ranch Last Man Standing II",
+   "city": "Dripping Springs",
+   "region": "Austin & Central Texas",
+   "month": "Apr",
+   "distances": [
+    "Backyard"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "Last-man-standing race at TwentyThree Ranch, with no set end time",
+   "official": "https://www.twentythreeranch.com/events/23ranch-last-man-standing-ii",
+   "signup": "https://www.twentythreeranch.com/events/23ranch-last-man-standing-ii/register",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
   },
   {
    "id": "west-texas-ultra",
@@ -1326,6 +1489,26 @@
    "terrainNote": "Hilly ranch trails near Glen Rose",
    "official": "https://www.mammothrace.com/high-hope-endurance",
    "signup": "https://runsignup.com/Race/TX/GlenRose/HighHopeEnduranceRun",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "monkey-butt-mayhem",
+   "name": "Monkey Butt Mayhem",
+   "city": "Gordonville",
+   "region": "DFW & North Texas",
+   "month": "May",
+   "distances": [
+    "6-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Hilly Cross Timbers trails with a steep 20% grade hill",
+   "official": "https://www.theactivejoe.com/monkey-butt-mayhem",
+   "signup": "https://ultrasignup.com/register.aspx?did=148202",
    "ran": "",
    "note": "",
    "signupNote": ""
@@ -1765,7 +1948,7 @@
    "official": "https://www.texasoutlawrunning.com/nochetrailruns",
    "signup": "https://ultrasignup.com/register.aspx?did=144871",
    "ran": "",
-   "note": "",
+   "note": "The organizer's site and UltraSignup say the 2027 edition has been cancelled.",
    "signupNote": ""
   },
   {
@@ -1831,10 +2014,10 @@
    "terrain": "Trail",
    "terrainNote": "Hilly loops in Cedar Hill",
    "official": "https://blazetrails.com/blaze-trails-running/blazin-summer-sufferfest-cedar-hill/",
-   "signup": "https://ultrasignup.com/register.aspx?did=131792",
+   "signup": "https://runsignup.com/Race/TX/CedarHill/BlazinSummerSufferfest",
    "ran": "",
    "note": "",
-   "signupNote": "Sign-up page found shows the Aug 2026 edition; check the race site for the next one."
+   "signupNote": ""
   },
   {
    "id": "captn-karls-reveille-ranch",
@@ -1903,6 +2086,26 @@
    "signupNote": ""
   },
   {
+   "id": "outlast-amarillo-night-out",
+   "name": "Outlast Amarillo Night Out Edition",
+   "city": "Amarillo",
+   "region": "West Texas & Panhandle",
+   "month": "Aug",
+   "distances": [
+    "6-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Night edition on a marked trail course; a 5K lap every hour on the hour for 6 hours",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Amarillo/OUTLASTAMARILLONIGHTOUTEDITION",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
    "id": "conquer-the-canyon-trail-race",
    "name": "Conquer the Canyon Trail Race",
    "city": "Claude",
@@ -1939,9 +2142,9 @@
    "terrain": "Trail",
    "terrainNote": "Cross Timbers trails in Gordonville",
    "official": "https://www.theactivejoe.com/crosstimbers",
-   "signup": "",
+   "signup": "https://ultrasignup.com/register.aspx?did=148227",
    "ran": "",
-   "note": "Registration for the 2027 event opens in December 2026 on the official site.",
+   "note": "Registration for the 2027 event opens in January 2027.",
    "signupNote": ""
   },
   {
@@ -2064,10 +2267,10 @@
    "terrain": "Trail",
    "terrainNote": "Singletrack, ranch roads and open fields",
    "official": "https://blazetrails.com/blaze-trails-running/six-o-trail-run/",
-   "signup": "https://ultrasignup.com/register.aspx?did=133252",
+   "signup": "https://runsignup.com/Race/TX/Cleburne/SixOTrailRun",
    "ran": "",
    "note": "",
-   "signupNote": "Sign-up page found shows the Sep 2026 edition; check the race site for the next one."
+   "signupNote": ""
   },
   {
    "id": "sky-island-trail-race",
@@ -2288,10 +2491,10 @@
    "terrain": "Mixed",
    "terrainNote": "Flat, fast paved, dirt and crushed-gravel rail-trail",
    "official": "https://www.texasoutlawrunning.com/harvest",
-   "signup": "https://ultrasignup.com/register.aspx?did=141326",
+   "signup": "https://ultrasignup.com/register.aspx?did=147407",
    "ran": "",
    "note": "",
-   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+   "signupNote": ""
   },
   {
    "id": "inks-lake-trail-run-ruck",
@@ -2394,7 +2597,7 @@
    "terrain": "Mixed",
    "terrainNote": "Flat, fast paved and crushed-stone rail-trail",
    "official": "https://www.ultraexpeditions.com/oktoberfest-trail-run",
-   "signup": "",
+   "signup": "https://runsignup.com/Race/TX/Farmersville/OktoberfestTrailRun",
    "ran": "",
    "note": "",
    "signupNote": ""
@@ -2416,10 +2619,10 @@
    "terrain": "Trail",
    "terrainNote": "Rolling singletrack, sand and rock in Palo Duro Canyon",
    "official": "https://www.palodurotrailraces.com/pd-trail-run-50-mile-50k-25k/",
-   "signup": "https://ultrasignup.com/register.aspx?did=135783",
+   "signup": "https://ultrasignup.com/register.aspx?did=147691",
    "ran": "",
    "note": "",
-   "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+   "signupNote": ""
   },
   {
    "id": "sarr-rocky-horror-trail-run",
@@ -2502,6 +2705,26 @@
    "ran": "",
    "note": "The organizer had not announced a 2027 date when we checked; the sign-up page shows the October 2026 edition.",
    "signupNote": "Sign-up page found shows the Oct 2026 edition; check the race site for the next one."
+  },
+  {
+   "id": "valley-and-victory-14-hour-ultra",
+   "name": "Valley and Victory 14 Hour Ultra",
+   "city": "Decatur",
+   "region": "DFW & North Texas",
+   "month": "Oct",
+   "distances": [
+    "14-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "14-hour timed race on a looped course through a private farm; individual or team of four",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Decatur/ValleyAndVictory",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
   },
   {
    "id": "40-50-mile-challenge-tyler",
@@ -2674,10 +2897,10 @@
    "terrain": "Trail",
    "terrainNote": "Rolling, sustained ascents and descents; some technical, some runnable",
    "official": "https://www.theactivejoe.com/dinosaurvalley",
-   "signup": "https://ultrasignup.com/register.aspx?did=133438",
+   "signup": "https://ultrasignup.com/register.aspx?did=148474",
    "ran": "",
    "note": "",
-   "signupNote": "Sign-up page found shows the Nov 2026 edition; check the race site for the next one."
+   "signupNote": ""
   },
   {
    "id": "el-monte-trail-run-50k-ultra",
@@ -3035,6 +3258,26 @@
    "signupNote": "Sign-up page found shows the Dec 2026 edition; check the race site for the next one."
   },
   {
+   "id": "last-man-standing-ultra-willis",
+   "name": "Last Man Standing Ultra",
+   "city": "Willis",
+   "region": "Houston & Gulf Coast",
+   "month": "Dec",
+   "distances": [
+    "Last man standing"
+   ],
+   "buckets": [
+    "Backyard"
+   ],
+   "terrain": "Not confirmed",
+   "terrainNote": "Last-man-standing race; a 5K loop every 50 minutes until one runner remains",
+   "official": "",
+   "signup": "https://runsignup.com/Race/TX/Willis/TheLastManStanding",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
    "id": "longhorn-last-person-standing",
    "name": "Longhorn Last Person Standing",
    "city": "Dripping Springs",
@@ -3092,6 +3335,28 @@
    "terrainNote": "Dirt singletrack, rooty trails and ATV roads; hilly 15-mile loops",
    "official": "https://www.texasoutlawrunning.com/naughty",
    "signup": "https://ultrasignup.com/register.aspx?did=136177",
+   "ran": "",
+   "note": "",
+   "signupNote": ""
+  },
+  {
+   "id": "outlast-dallas",
+   "name": "Outlast Dallas",
+   "city": "Granbury",
+   "region": "DFW & North Texas",
+   "month": "Dec",
+   "distances": [
+    "6-hour",
+    "12-hour",
+    "24-hour"
+   ],
+   "buckets": [
+    "Timed"
+   ],
+   "terrain": "Trail",
+   "terrainNote": "Marked trail course at Twin Canyons Ranch Resort; a 5K lap every hour on the hour for 6, 12 or 24 hours",
+   "official": "https://race.runoutlast.com/outlastdallas",
+   "signup": "https://race.runoutlast.com/outlastdallas",
    "ran": "",
    "note": "",
    "signupNote": ""
@@ -3198,28 +3463,6 @@
    "terrainNote": "Concrete and asphalt course",
    "official": "https://rtdtexas.com/index.php/texas-double/",
    "signup": "https://runsignup.com/Race/TX/Dallas/TexasDouble",
-   "ran": "",
-   "note": "",
-   "signupNote": ""
-  },
-  {
-   "id": "texmas-trail-race",
-   "name": "Texmas Trail Race",
-   "city": "Smithville",
-   "region": "Austin & Central Texas",
-   "month": "Dec",
-   "distances": [
-    "57K",
-    "104K"
-   ],
-   "buckets": [
-    "50K",
-    "100K"
-   ],
-   "terrain": "Trail",
-   "terrainNote": "7.1-mile loop of narrow paths and singletrack in the Lost Pines; some rocky sections",
-   "official": "https://www.riseracingco.com/texmas-trail-race",
-   "signup": "https://ultrasignup.com/register.aspx?did=133788",
    "ran": "",
    "note": "",
    "signupNote": ""
