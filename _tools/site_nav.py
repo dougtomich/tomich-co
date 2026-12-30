@@ -35,6 +35,7 @@ SECTIONS = {
     "/strength/": "/training/",
     "/ultrarunning/races/": "/training/",
     "/bible/": "/bible/",
+    "/bible-quiz/": "/bible/",
     "/blog/": "/blog/",
     "/about.html": "/about.html",
 }
