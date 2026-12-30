@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Blog",
+    "intro": "Practical guides on the things behind what I build and use: faith habits, family, training and gear. Short, specific and written to be used."
+  },
+  "posts": [
+    {
+      "slug": "phone-fast-lent-2027",
+      "title": "How to Do a Phone Fast for Lent 2027 (Scripture Before Phone)",
+      "description": "A simple 40-day phone fast for Lent 2027: pick your fast, measure your screen time, put Scripture first each morning and decide what to keep on Easter.",
+      "date": "2026-12-30",
+      "topic": "Faith habits",
+      "minutes": 6,
+      "cta": {
+        "heading": "Want the journal for it?",
+        "text": "Scripture Before Phone is the 40-day printable journal I built for this: a reading, one question, a phone check and space to pray each day, plus a Lent 2027 dates page.",
+        "links": [
+          {"label": "Get the free 7-day sampler", "url": "https://payhip.com/b/84Y1r", "key": "84Y1r"},
+          {"label": "Full 40-day journal, $7.99", "url": "https://payhip.com/b/9XYBq", "key": "9XYBq"}
+        ]
+      }
+    },
+    {
+      "slug": "christian-goal-setting",
+      "title": "Christian Goal Setting for 2027: A Simple Yearly Review",
+      "description": "A short, honest way to set goals as a Christian: score six areas of life, pick a few goals across Mind, Body, Spirit and Meaning, and hold them loosely.",
+      "date": "2026-12-30",
+      "topic": "Faith habits",
+      "minutes": 6,
+      "cta": {
+        "heading": "Want the spreadsheet I use?",
+        "text": "Faith Habit is the planner I've kept in a spreadsheet since 2016: the life balance check-in, a goal tracker, gratitude and prayer journals and a 75-day challenge tracker. Works in Excel and Google Sheets.",
+        "links": [
+          {"label": "Faith Habit planner, $14.99", "url": "https://payhip.com/b/XoAy7", "key": "XoAy7"}
+        ]
+      }
+    },
+    {
+      "slug": "talk-to-aging-parents",
+      "title": "How to Talk to Your Aging Parents About the Future (Before a Crisis)",
+      "description": "How to start the conversation with aging parents about care, money and documents: when to bring it up, what to say, what to ask and what to get in place.",
+      "date": "2026-12-30",
+      "topic": "Family",
+      "minutes": 7,
+      "cta": {
+        "heading": "Want a plan for the whole thing?",
+        "text": "Before the Crisis is a 22-page guide and an Excel planner that walk through the talks, the care choices and the money in six stages. Start with the free conversation starter.",
+        "links": [
+          {"label": "Get the free starter kit", "url": "https://payhip.com/b/SVs4D", "key": "SVs4D"},
+          {"label": "Guide + planner, $19.99", "url": "https://payhip.com/b/qPowc", "key": "qPowc"}
+        ]
+      }
+    }
+  ]
+}

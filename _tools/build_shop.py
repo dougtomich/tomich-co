@@ -58,7 +58,7 @@ def card(p, line):
             <p>{e(p['blurb'])}</p>{guide}
             <div class="shop-card-foot">
               <span class="shop-price">{e(p['price'])}</span>
-              <a href="https://payhip.com/b/{key}" class="payhip-buy-button shop-buy" data-theme="none" data-product="{key}" data-method="overlay" data-line="{e(line['id'])}">Buy now</a>
+              <a href="https://payhip.com/b/{key}" class="payhip-buy-button shop-buy" data-theme="none" data-product="{key}" data-method="overlay" data-line="{e(line['id'])}">{'Get it free' if p['price'].lower() == 'free' else 'Buy now'}</a>
             </div>
           </div>
         </article>"""
@@ -70,7 +70,7 @@ def schema(lines, name):
         for p in line["products"]:
             item = {"@type": "Product", "name": p["name"], "description": p["blurb"],
                     "brand": {"@type": "Brand", "name": line["name"]},
-                    "offers": {"@type": "Offer", "price": p["price"].lstrip("$"), "priceCurrency": "USD",
+                    "offers": {"@type": "Offer", "price": "0" if p["price"].lower() == "free" else p["price"].lstrip("$"), "priceCurrency": "USD",
                                "availability": "https://schema.org/InStock", "url": f"https://payhip.com/b/{p['key']}"}}
             if p.get("image"):
                 item["image"] = p["image"]
