@@ -376,7 +376,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 /* --- Home page doors --- */
-.home-doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.home-doors { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
 .home-door { display: flex; flex-direction: column; gap: 0.35rem; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 12px; padding: 1.5rem; color: var(--color-text); transition: box-shadow 0.2s, transform 0.15s; }
 .home-door:hover { text-decoration: none; color: var(--color-text); box-shadow: 0 4px 20px var(--color-card-shadow); transform: translateY(-2px); }
 .home-door-label { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
@@ -386,7 +386,8 @@ img { max-width: 100%; height: auto; display: block; }
 .home-door-shop .home-door-text { color: rgba(255,255,255,0.8); }
 .home-brands { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
 .home-brands span { background: var(--line); color: #fff; font-size: 0.85rem; font-weight: 600; padding: 0.3rem 0.75rem; border-radius: 999px; }
-@media (max-width: 800px) { .home-doors { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .home-doors { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .home-doors { grid-template-columns: 1fr; } }
 .home-books { margin: -0.75rem 0 1.5rem; font-size: 0.95rem; color: var(--color-text-secondary); }
 .home-books strong { color: var(--color-text); }
 
@@ -432,3 +433,9 @@ a.blog-cta-btn-2:hover { color: #3450b4; }
 .about-body h2 { font-size: 1.2rem; font-weight: 700; margin: 2rem 0 0.75rem; }
 .about-body ul { margin: 0 0 1.25rem 1.25rem; }
 .about-body li { margin-bottom: 0.6rem; }
+
+/* --- Bible Quiz page --- */
+.bible-quiz { max-width: 640px; margin: 0 auto 1.5rem; text-align: center; }
+.bible-quiz iframe { border: 1px solid var(--color-border); border-radius: 12px; display: block; }
+.bible-quiz-credit { font-size: 0.85rem; color: var(--color-text-secondary); margin-top: 0.5rem; }
+.bible-quiz-more { max-width: 640px; margin: 0 auto 2rem; text-align: center; color: var(--color-text-secondary); }

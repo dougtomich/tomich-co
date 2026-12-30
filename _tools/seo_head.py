@@ -50,6 +50,7 @@ _LR = [("Shop", "/shop/"), ("License Ready", "/shop/license-ready/"), ("Exam gui
 CRUMBS["/exams/"] = _LR
 for _x in json.loads((ROOT / "_data" / "exams.json").read_text(encoding="utf-8"))["exams"]:
     CRUMBS[f"/exams/{_x['slug']}/"] = _LR + [(_x["short"], f"/exams/{_x['slug']}/")]
+CRUMBS["/bible-quiz/"] = [("Bible Quiz", "/bible-quiz/")]
 # Blog (built by build_blog.py from _data/blog/posts.json)
 CRUMBS["/blog/"] = [("Blog", "/blog/")]
 for _p in json.loads((ROOT / "_data" / "blog" / "posts.json").read_text(encoding="utf-8"))["posts"]:
