@@ -133,3 +133,51 @@ html.js .main-content.kd-wide{padding-bottom:11rem;}
 .kdir .community-disclaimer{color:var(--muted);font-style:italic}
 .kdir .community-empty{color:var(--muted)}
 .kdir .compare-table .community-sources{flex-direction:column;gap:.2rem}
+.kdir .field-help{font-size:.7rem;color:var(--muted);line-height:1.4}
+.kdir .filter-checks{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem}
+.kdir .filter-buttons,.kdir .tray-buttons{display:flex;flex-wrap:wrap;gap:.6rem}
+.kdir .tray-buttons .button{flex-shrink:0;padding:.65rem .8rem;font-size:.75rem}
+.kdir .doug-note{margin:-.6rem 0 1rem;padding:.45rem .7rem;background:#f4ead4;border-left:3px solid #e0c58a;border-radius:0 .35rem .35rem 0;font-size:.8rem;color:#5e3a0e}
+.kdir .community{padding:.5rem .6rem}
+.kdir .community-toggle{display:flex;align-items:center;gap:.5rem;width:100%;min-height:2.5rem;padding:.35rem .3rem;border:0;background:none;color:var(--pine);font-weight:700;font-size:.9rem;text-align:left}
+.kdir .community-toggle-count{margin-left:auto;font-weight:500;font-size:.72rem;color:var(--muted)}
+.kdir .community-toggle-icon::before{content:"+";display:inline-block;width:1.2rem;text-align:center;font-weight:700}
+.kdir .community-toggle[aria-expanded="true"] .community-toggle-icon::before{content:"\2212"}
+.kdir .community-body{padding:.2rem .3rem .3rem}
+.kdir .view-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem 1rem;margin:0 0 1rem}
+.kdir .view-switch{display:inline-flex;border:1px solid #c7d2e0;border-radius:.5rem;overflow:hidden;background:#fff}
+.kdir .view-button{min-height:2.6rem;padding:.45rem 1.1rem;border:0;background:#fff;color:var(--pine);font-weight:650;font-size:.85rem}
+.kdir .view-button[aria-pressed="true"]{background:var(--pine);color:#fff}
+.kdir .view-help{margin:0}
+.kdir .operator-table-wrap{max-width:100%;overflow:auto;overscroll-behavior-x:contain;border:1px solid var(--line);border-radius:.75rem;background:#fff;max-height:80vh}
+.kdir .operator-table{width:100%;min-width:62rem;border-collapse:separate;border-spacing:0;font-size:.82rem}
+.kdir .operator-table th,.kdir .operator-table td{text-align:left;vertical-align:top;padding:.6rem .7rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.kdir .operator-table thead th{position:sticky;top:0;z-index:2;background:#eef2f8;padding:0;white-space:nowrap}
+.kdir .sort-button{display:flex;align-items:center;gap:.2rem;width:100%;min-height:2.6rem;padding:.55rem .7rem;border:0;background:none;color:var(--ink);font-weight:700;font-size:.78rem;text-align:left;white-space:nowrap}
+.kdir .sort-button:hover{background:#eff6ff}
+.kdir .operator-table tbody th{font-weight:650;min-width:11rem;max-width:14rem}
+.kdir .operator-table th:first-child{position:sticky;left:0;z-index:1;background:#fff;border-right:1px solid var(--line)}
+.kdir .operator-table thead th:first-child{z-index:3;background:#eef2f8}
+.kdir .operator-row{cursor:pointer}
+.kdir .operator-row:hover > *{background:#ffffff}
+.kdir .operator-row:hover > th:first-child{background:#ffffff}
+.kdir .operator-row.is-pick > th:first-child{box-shadow:inset 3px 0 0 #e0c58a}
+.kdir .row-toggle{display:block;width:100%;min-height:2.2rem;padding:0;border:0;background:none;color:var(--pine);font-weight:650;text-align:left;text-decoration:underline;text-underline-offset:.2em}
+.kdir .row-toggle[aria-expanded="true"]{color:var(--forest)}
+.kdir .operator-table .doug-pick{font-size:.66rem;white-space:nowrap}
+.kdir .row-detail > td{background:#ffffff;padding:.9rem 1rem}
+.kdir .row-detail-inner{max-width:46rem}
+.kdir .row-detail-title{margin:0 0 .5rem;font-weight:750}
+.kdir .row-detail .doug-note{margin:.2rem 0 .6rem}
+.kdir .row-detail-facts{display:grid;gap:.55rem;font-size:.8rem}
+.kdir .row-detail-facts dt{font-weight:700}
+.kdir .row-detail-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+.kdir .row-detail-actions .button{font-size:.78rem;padding:.5rem .8rem;min-height:2.5rem}
+@media(max-width:40rem){.kdir .operator-table{min-width:56rem}
+.kdir .operator-table tbody th{min-width:8.5rem;max-width:9.5rem}
+.kdir .view-help{font-size:.75rem}
+}
+.kdir .operator-table td[data-column="city"],.kdir .operator-table td[data-column="country"]{overflow-wrap:normal;min-width:5.5rem}
+.kdir .row-detail-inner{position:sticky;left:.75rem;max-width:calc(100vw - 3.5rem)}
+@media(min-width:64rem){.kdir .row-detail-inner{max-width:46rem}
+}
