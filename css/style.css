@@ -396,3 +396,39 @@ img { max-width: 100%; height: auto; display: block; }
 .faq details { border: 1px solid var(--color-border); border-radius: 10px; padding: 0.85rem 1.1rem; margin-bottom: 0.6rem; background: var(--color-bg); }
 .faq summary { font-weight: 600; cursor: pointer; }
 .faq details p { margin-top: 0.5rem; color: var(--color-text-secondary); font-size: 0.95rem; line-height: 1.6; }
+
+/* --- Blog (/blog/, built by _tools/build_blog.py) --- */
+.blog-list { display: grid; gap: 1rem; margin: 1rem 0 2.5rem; }
+.blog-card { display: block; border: 1px solid var(--color-border); border-radius: 12px; padding: 1.25rem 1.5rem; color: var(--color-text); transition: box-shadow 0.2s, transform 0.15s; }
+.blog-card:hover { text-decoration: none; color: var(--color-text); box-shadow: 0 4px 20px var(--color-card-shadow); transform: translateY(-2px); }
+.blog-card h2 { font-size: 1.25rem; font-weight: 700; line-height: 1.35; margin: 0.2rem 0 0.4rem; }
+.blog-card p { font-size: 0.95rem; color: var(--color-text-secondary); line-height: 1.55; }
+.blog-card-topic { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-accent); }
+.blog-card-meta { display: block; margin-top: 0.6rem; font-size: 0.8rem; color: var(--color-text-secondary); }
+.blog-post { max-width: 44rem; }
+.blog-post .page-header h1 { line-height: 1.2; }
+.blog-body { font-size: 1.05rem; line-height: 1.75; }
+.blog-body p { margin-bottom: 1.1rem; }
+.blog-body h2 { font-size: 1.35rem; font-weight: 700; margin: 2rem 0 0.6rem; letter-spacing: -0.01em; }
+.blog-body ul { margin: 0 0 1.1rem 1.25rem; }
+.blog-body li { margin-bottom: 0.4rem; }
+.blog-body .post-note { font-size: 0.88rem; color: var(--color-text-secondary); background: var(--color-surface); border-radius: 8px; padding: 0.6rem 0.9rem; }
+.blog-cta { margin: 2.5rem 0; padding: 1.5rem; border-radius: 12px; background: var(--color-surface); border: 1px solid var(--color-border); }
+.blog-cta h2 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.4rem; }
+.blog-cta p { font-size: 0.95rem; color: var(--color-text-secondary); line-height: 1.6; }
+.blog-cta-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0 0.75rem; }
+a.blog-cta-btn, a.blog-cta-btn:visited { display: inline-block; background: #3450b4; color: #fff; padding: 0.6rem 1.2rem; border-radius: 8px; font-weight: 600; font-size: 0.95rem; }
+a.blog-cta-btn:hover { color: #fff; text-decoration: none; filter: brightness(1.12); }
+a.blog-cta-btn-2, a.blog-cta-btn-2:visited { background: transparent; color: #3450b4; border: 2px solid #3450b4; }
+a.blog-cta-btn-2:hover { color: #3450b4; }
+.blog-cta-note { font-size: 0.82rem !important; }
+.blog-more { max-width: 44rem; margin-bottom: 2.5rem; }
+.blog-more h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; }
+.blog-more ul { margin-left: 1.25rem; }
+
+/* --- About --- */
+.about-body { max-width: 44rem; font-size: 1rem; line-height: 1.8; }
+.about-body p { margin-bottom: 1.25rem; }
+.about-body h2 { font-size: 1.2rem; font-weight: 700; margin: 2rem 0 0.75rem; }
+.about-body ul { margin: 0 0 1.25rem 1.25rem; }
+.about-body li { margin-bottom: 0.6rem; }

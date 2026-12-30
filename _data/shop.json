@@ -25,10 +25,31 @@
     {
       "id": "small-reps",
       "name": "Small Reps",
-      "tagline": "Do-it-don't-just-read-it challenges for the hard, human stuff. 21 days, one small rep a day.",
+      "tagline": "Small, do-it-don't-just-read-it tools for the hard, human stuff: faith habits, aging parents and the conversations in between. One small rep at a time.",
       "color": "#3450b4",
       "store": "https://payhip.com/smallreps",
       "products": [
+        {
+          "key": "qPowc",
+          "name": "Before the Crisis: A Plan for Your Aging Parents",
+          "price": "$19.99",
+          "blurb": "A 22-page guide and a 14-tab Excel planner for the talks, the care choices and the money, in six stages.",
+          "image": "/images/before-the-crisis.jpg"
+        },
+        {
+          "key": "9XYBq",
+          "name": "Scripture Before Phone: 40-Day Phone Fast Journal",
+          "price": "$7.99",
+          "blurb": "A printable journal to open God's word before you open your phone. Ten minutes a day, Lent 2027 dates included.",
+          "image": "/images/scripture-before-phone.jpg"
+        },
+        {
+          "key": "XoAy7",
+          "name": "Faith Habit: Christian Life Planner",
+          "price": "$14.99",
+          "blurb": "The spreadsheet I've used since 2016: life balance, gratitude, prayer, goals and a 75-day challenge tracker. Excel and Google Sheets.",
+          "image": "/images/faith-habit-planner.jpg"
+        },
         {
           "key": "Hsk86",
           "name": "The 21-Day Comeback",
@@ -49,6 +70,22 @@
           "price": "$14.99",
           "blurb": "21 days of reps for the dad, not the kid. For fathers of middle schoolers stuck between pushing and backing off.",
           "image": "https://pe56d.s3.amazonaws.com/o_1k9qudb8a1l9q1l2di3f101u1dvl1a.png"
+        },
+        {
+          "key": "SVs4D",
+          "name": "Free: The First Conversation Starter Kit",
+          "price": "Free",
+          "blurb": "A short starter for the first talk with your parents about the future, from Before the Crisis.",
+          "image": "/images/before-the-crisis-starter.jpg",
+          "badge": "Free"
+        },
+        {
+          "key": "84Y1r",
+          "name": "Free: Scripture Before Phone 7-Day Sampler",
+          "price": "Free",
+          "blurb": "The first week of the phone fast journal, free to print.",
+          "image": "/images/scripture-before-phone-sampler.jpg",
+          "badge": "Free"
         }
       ],
       "for": "For personal growth and the hard conversations"

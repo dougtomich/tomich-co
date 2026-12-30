@@ -18,6 +18,7 @@ NAV = [
     ("/field-tested/", "Field Tested"),
     ("/training/", "Training"),
     ("/bible/", "Bible Study"),
+    ("/blog/", "Blog"),
     ("/about.html", "About"),
 ]
 
@@ -34,6 +35,7 @@ SECTIONS = {
     "/strength/": "/training/",
     "/ultrarunning/races/": "/training/",
     "/bible/": "/bible/",
+    "/blog/": "/blog/",
     "/about.html": "/about.html",
 }
 
