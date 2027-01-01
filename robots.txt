@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /_data/
+Disallow: /_tools/
 
 Sitemap: https://tomich.co/sitemap.xml
